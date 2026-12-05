@@ -82,7 +82,7 @@
   const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
   const revealTargets = [
     ...document.querySelectorAll(
-      '.hero-copy,.hero-art,.hero-index,.section-heading,.manifesto,.newsletter,.page-wrap > *,.faq-item'
+      '.hero-copy,.hero-art,.hero-index,.hero-float,.section-heading,.features-heading,.feature-orbit,.feature-node,.manifesto,.newsletter,.page-wrap > *,.faq-item'
     ),
     ...document.querySelectorAll('.article-card .card-top,.article-card .card-art,.article-card .card-body')
   ];
@@ -127,12 +127,12 @@
       const y = (event.clientY - bounds.top) / bounds.height - 0.5;
       heroArt.style.setProperty('--pointer-x', (x * 3.5).toFixed(2) + 'deg');
       heroArt.style.setProperty('--pointer-y', (y * -3.5).toFixed(2) + 'deg');
-      heroArt.style.transform = 'perspective(1100px) rotateY(' +
-        (x * 3.5).toFixed(2) + 'deg) rotateX(' + (y * -3.5).toFixed(2) + 'deg)';
+      heroArt.style.transform = 'translate(-50%,-43%) perspective(1100px) rotateY(' +
+        (x * 3.5).toFixed(2) + 'deg) rotateX(' + (y * -3.5).toFixed(2) + 'deg) scale(1)';
     });
 
     heroArt.addEventListener('pointerleave', () => {
-      heroArt.style.transform = '';
+      heroArt.style.removeProperty('transform');
     });
   }
 })();
