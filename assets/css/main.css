@@ -214,3 +214,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 /* Keep the dimensional orbital path above legacy hero-motion declarations. */
 .hero-art .orbit-one{animation:orbit-3d-a 24s linear infinite!important}
 .hero-art .orbit-two{animation:orbit-3d-b 32s linear infinite!important}
+
+@media(hover:hover) and (pointer:fine){
+  .article-card.js-reveal.is-visible:hover{transform:translateY(-10px) rotateX(2deg) rotateY(-1deg)}
+}
