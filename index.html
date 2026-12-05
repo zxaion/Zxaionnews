@@ -1,14 +1,20 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090b12">
-  <meta name="description" content="Kabar resmi, catatan pengembangan, dan pembaruan ekosistem ZXAION VERSE.">
+  <meta name="theme-color" content="#101110">
+  <meta name="description" content="The official ZXAION VERSE journal — product releases, creative culture, development stories, and ecosystem updates.">
   <link rel="canonical" href="https://znews.pages.dev/">
   <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/main.css?v=20261205-motion2">
-  <title>ZXAION NEWS — Updates from the Verse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261205-editorial3d">
+  <title>ZXAION NEWS — A world of ideas, in motion.</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZXAION NEWS — A world of ideas, in motion.">
+  <meta property="og:description" content="The official journal of the ZXAION VERSE ecosystem.">
+  <meta property="og:url" content="https://znews.pages.dev/">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","name":"ZXAION VERSE","url":"https://znews.pages.dev/","logo":"https://znews.pages.dev/assets/images/brand-mark.svg"}
   </script>
@@ -16,34 +22,106 @@
 <body>
   <header class="site-header">
     <a class="brand" href="/" aria-label="ZXAION News home"><span class="brand-mark">Z</span><span>ZXAION <b>NEWS</b></span></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-    <nav id="primary-nav" class="nav"><a href="#updates">Updates</a><a href="/white-paper.html">White Paper</a><a href="/faq.html">FAQ</a><a class="nav-cta" href="#newsletter">Explore the Verse <span>↗</span></a></nav>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">Menu</button>
+    <nav id="primary-nav" class="nav" aria-label="Main navigation">
+      <a href="#updates">Journal</a><a href="#ecosystem">Ecosystem</a><a href="/white-paper.html">White Paper</a><a href="/faq.html">FAQ</a>
+      <a class="nav-cta" href="#newsletter">Explore the Verse <span>↗</span></a>
+    </nav>
   </header>
+
   <main>
-    <section class="hero">
-      <div class="hero-copy"><p class="eyebrow"><span class="live-dot"></span> THE OFFICIAL UPDATE JOURNAL</p><h1>One verse.<br><em>Many creations.</em></h1><p class="hero-lead">The latest news, product releases, development notes, and stories from the ZXAION VERSE ecosystem.</p><a class="button button-primary" href="#updates">Discover updates <span>↓</span></a></div>
-      <div class="hero-art" aria-label="Abstract ZXAION visual"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-core">Z<span>.</span></div><span class="art-label">CREATIVE<br>ECOSYSTEM / 001</span></div>
-      <div class="hero-index"><span>INDEPENDENT DIGITAL ECOSYSTEM</span><span>EST. ZXAION VERSE</span></div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> THE OFFICIAL ZXAION JOURNAL</p>
+        <h1 id="hero-title">A world of ideas,<br><em>in motion.</em></h1>
+        <p class="hero-lead">Stories, releases, and creative signals from an expanding digital ecosystem. Discover what is being built across the ZXAION VERSE.</p>
+        <a class="button button-primary" href="#updates">Enter the journal <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Dimensional ZXAION emblem">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-core" aria-hidden="true">Z<span>.</span></div>
+        <span class="art-label">AN OPEN CREATIVE UNIVERSE<br>EST. / ZXAION VERSE</span>
+      </div>
+      <div class="hero-index"><span>INDEPENDENT DIGITAL ECOSYSTEM</span><span>IDEAS INTO EXPERIENCE&nbsp; / &nbsp;001</span></div>
     </section>
-    <section class="ticker" aria-label="Topics"><div>ZX GALLERY <i>✳</i> ZXSTORE <i>✳</i> ZAUDIO <i>✳</i> ZXAION AI <i>✳</i> CREATOR CULTURE <i>✳</i> </div></section>
+
+    <section class="ticker" aria-label="ZXAION ecosystem topics">
+      <div>CREATIVE TECHNOLOGY <i>✳</i> DIGITAL CULTURE <i>✳</i> NEW PERSPECTIVES <i>✳</i> COMMUNITY <i>✳</i> ZXAION VERSE <i>✳</i></div>
+    </section>
+
     <section class="section updates-section" id="updates">
-      <div class="section-heading"><div><p class="eyebrow">LATEST FROM THE ECOSYSTEM</p><h2>What's <em>new.</em></h2></div><p class="section-note">A central place for product news, release notes, and project announcements.</p></div>
-      <div class="filter-row" role="group" aria-label="Filter updates"><button class="filter active" data-filter="all">All updates</button><button class="filter" data-filter="products">Products</button><button class="filter" data-filter="community">Community</button></div>
+      <div class="section-heading">
+        <div><p class="eyebrow">THE JOURNAL / 01—08</p><h2>Explore the <em>universe.</em></h2></div>
+        <p class="section-note">One connected space for product stories, creative projects, and the ideas shaping what comes next.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter journal topics">
+        <button class="filter active" data-filter="all" aria-pressed="true">All stories</button>
+        <button class="filter" data-filter="products" aria-pressed="false">Products</button>
+        <button class="filter" data-filter="community" aria-pressed="false">Community</button>
+      </div>
       <div class="article-grid" id="article-grid" aria-live="polite">
-        <article class="article-card feature-card"><div class="card-top"><span>ECOSYSTEM</span><span>OVERVIEW / 001</span></div><div class="card-art art-purple"><span class="art-symbol">Z<span>.</span></span></div><div class="card-body"><p class="card-meta">PROJECT OVERVIEW · EDITORIAL</p><h3>Welcome to the ZXAION VERSE update journal</h3><p>Follow product announcements, development milestones, and ecosystem stories from one official publication.</p><a href="/white-paper.html" class="text-link">Read the overview <span>↗</span></a></div></article>
-        <article class="article-card"><div class="card-top"><span>PRODUCTS</span><span>01 / 08</span></div><div class="card-art art-blue"><span class="product-glyph">▧</span></div><div class="card-body"><p class="card-meta">PRODUCT TRACKER</p><h3>ZX Gallery</h3><p>Gallery platform updates, collection notes, and image discovery improvements.</p><a href="/categories/zx-gallery.html" class="text-link">View topic <span>↗</span></a></div></article>
-        <article class="article-card"><div class="card-top"><span>PRODUCTS</span><span>02 / 08</span></div><div class="card-art art-orange"><span class="product-glyph">◇</span></div><div class="card-body"><p class="card-meta">PRODUCT TRACKER</p><h3>ZXStore</h3><p>Store announcements, digital offerings, and shopping experience updates.</p><a href="/categories/zxstore.html" class="text-link">View topic <span>↗</span></a></div></article>
-        <article class="article-card"><div class="card-top"><span>PRODUCTS</span><span>03 / 08</span></div><div class="card-art art-green"><span class="product-glyph">♫</span></div><div class="card-body"><p class="card-meta">PRODUCT TRACKER</p><h3>ZAUDIO</h3><p>Audio platform news, listening features, and creator updates.</p><a href="/categories/zaudio.html" class="text-link">View topic <span>↗</span></a></div></article>
-        <article class="article-card"><div class="card-top"><span>AI & TOOLS</span><span>04 / 08</span></div><div class="card-art art-pink"><span class="product-glyph">✳</span></div><div class="card-body"><p class="card-meta">PRODUCT TRACKER</p><h3>ZXAION AI</h3><p>AI tools, agent capabilities, and workflow development notes.</p><a href="/categories/zxaion-ai.html" class="text-link">View topic <span>↗</span></a></div></article>
-        <article class="article-card"><div class="card-top"><span>CREATOR MEDIA</span><span>05 / 08</span></div><div class="card-art art-yellow"><span class="product-glyph">▤</span></div><div class="card-body"><p class="card-meta">CONTENT LIBRARY</p><h3>E-books & Footage</h3><p>Digital publications, production resources, and video footage announcements.</p><a href="/categories/ebooks.html" class="text-link">Explore resources <span>↗</span></a></div></article>
-        <article class="article-card"><div class="card-top"><span>COMMUNITY</span><span>06 / 08</span></div><div class="card-art art-cyan"><span class="product-glyph">◎</span></div><div class="card-body"><p class="card-meta">COMMUNITY TRACKER</p><h3>Community Chat</h3><p>Community initiatives, participation notes, and communication updates.</p><a href="/categories/community.html" class="text-link">View topic <span>↗</span></a></div></article>
-        <article class="article-card"><div class="card-top"><span>APPLICATIONS</span><span>07 / 08</span></div><div class="card-art art-slate"><span class="product-glyph">▣</span></div><div class="card-body"><p class="card-meta">APP TRACKER</p><h3>ZXAION Apps</h3><p>Application releases, compatibility notes, and platform improvements.</p><a href="/categories/applications.html" class="text-link">View topic <span>↗</span></a></div></article>
+        <article class="article-card feature-card">
+          <div class="card-top"><span>THE ECOSYSTEM</span><span>01 / 08</span></div>
+          <div class="card-art art-purple"><span class="art-symbol">Z<span>.</span></span></div>
+          <div class="card-body"><p class="card-meta">FOUNDATION / EDITORIAL</p><h3>Inside the ZXAION VERSE</h3><p>An evolving creative ecosystem connecting digital experiences, tools, and people through a shared vision.</p><a href="/white-paper.html" class="text-link">Discover the vision <span>↗</span></a></div>
+        </article>
+        <article class="article-card">
+          <div class="card-top"><span>PRODUCTS</span><span>02 / 08</span></div>
+          <div class="card-art art-blue"><span class="product-glyph">▧</span></div>
+          <div class="card-body"><p class="card-meta">VISUAL DISCOVERY</p><h3>ZX Gallery</h3><p>A visual destination for discovering, collecting, and exploring digital imagery.</p><a href="/categories/zx-gallery.html" class="text-link">Explore topic <span>↗</span></a></div>
+        </article>
+        <article class="article-card">
+          <div class="card-top"><span>PRODUCTS</span><span>03 / 08</span></div>
+          <div class="card-art art-orange"><span class="product-glyph">◇</span></div>
+          <div class="card-body"><p class="card-meta">DIGITAL COMMERCE</p><h3>ZXStore</h3><p>Updates on digital offerings, store experiences, and new ways to access creative work.</p><a href="/categories/zxstore.html" class="text-link">Explore topic <span>↗</span></a></div>
+        </article>
+        <article class="article-card">
+          <div class="card-top"><span>PRODUCTS</span><span>04 / 08</span></div>
+          <div class="card-art art-green"><span class="product-glyph">♫</span></div>
+          <div class="card-body"><p class="card-meta">SOUND & CULTURE</p><h3>ZAUDIO</h3><p>Audio experiences, listening features, and stories from the sound side of the Verse.</p><a href="/categories/zaudio.html" class="text-link">Explore topic <span>↗</span></a></div>
+        </article>
+        <article class="article-card">
+          <div class="card-top"><span>PRODUCTS</span><span>05 / 08</span></div>
+          <div class="card-art art-pink"><span class="product-glyph">✳</span></div>
+          <div class="card-body"><p class="card-meta">INTELLIGENCE & TOOLS</p><h3>ZXAION AI</h3><p>Research, AI-assisted workflows, and the tools being shaped for creative work.</p><a href="/categories/zxaion-ai.html" class="text-link">Explore topic <span>↗</span></a></div>
+        </article>
+        <article class="article-card">
+          <div class="card-top"><span>CREATOR MEDIA</span><span>06 / 08</span></div>
+          <div class="card-art art-yellow"><span class="product-glyph">▤</span></div>
+          <div class="card-body"><p class="card-meta">KNOWLEDGE & RESOURCES</p><h3>E-books & Footage</h3><p>Digital publications, production resources, and visual material for creators.</p><a href="/categories/ebooks.html" class="text-link">Explore resources <span>↗</span></a></div>
+        </article>
+        <article class="article-card">
+          <div class="card-top"><span>COMMUNITY</span><span>07 / 08</span></div>
+          <div class="card-art art-cyan"><span class="product-glyph">◎</span></div>
+          <div class="card-body"><p class="card-meta">PEOPLE & PARTICIPATION</p><h3>Community</h3><p>Community initiatives, shared projects, and opportunities to take part.</p><a href="/categories/community.html" class="text-link">Meet the community <span>↗</span></a></div>
+        </article>
+        <article class="article-card">
+          <div class="card-top"><span>APPLICATIONS</span><span>08 / 08</span></div>
+          <div class="card-art art-slate"><span class="product-glyph">▣</span></div>
+          <div class="card-body"><p class="card-meta">TOOLS & EXPERIENCES</p><h3>ZXAION Apps</h3><p>Application releases, platform improvements, and useful experiences across devices.</p><a href="/categories/applications.html" class="text-link">Explore apps <span>↗</span></a></div>
+        </article>
       </div>
     </section>
-    <section class="manifesto"><p class="eyebrow">THE BIGGER PICTURE</p><h2>Build. Create.<br><em>Connect.</em></h2><p>ZXAION VERSE brings creative tools, digital content, and community experiences into a connected ecosystem. This journal documents that journey.</p><a class="text-link" href="/white-paper.html">Explore the white paper <span>↗</span></a></section>
-    <section class="newsletter" id="newsletter"><div><p class="eyebrow">STAY IN THE LOOP</p><h2>Keep up with<br><em>what's next.</em></h2></div><p>Bookmark this journal for official announcements and product release notes. New entries will appear here as they are published.</p></section>
+
+    <section class="manifesto" id="ecosystem">
+      <p class="eyebrow">A SHARED CREATIVE DIRECTION / 02</p>
+      <h2>Build with intent.<br><em>Move ideas forward.</em></h2>
+      <p>ZXAION VERSE brings creative technology, digital content, and community experiences into one evolving ecosystem. This journal is where that journey takes shape — one release, experiment, and story at a time.</p>
+      <a class="text-link" href="/white-paper.html">Read the ecosystem white paper <span>↗</span></a>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div><p class="eyebrow">THE NEXT CHAPTER / 03</p><h2>Stay close to<br><em>what's next.</em></h2></div>
+      <p>Keep this journal close for official announcements, product updates, and new stories from across the ZXAION VERSE. The next chapter starts here.</p>
+    </section>
   </main>
-  <footer class="site-footer"><a class="brand" href="/"><span class="brand-mark">Z</span><span>ZXAION <b>NEWS</b></span></a><p>Independent updates from the ZXAION VERSE ecosystem.</p><div><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/white-paper.html">White Paper</a></div><small>© <span id="year"></span> ZXAION VERSE. Information is subject to official release notes.</small></footer>
-  <script src="/assets/js/app.js?v=20261205-motion2" defer></script>
+
+  <footer class="site-footer">
+    <a class="brand" href="/"><span class="brand-mark">Z</span><span>ZXAION <b>NEWS</b></span></a>
+    <p>An independent journal from the ZXAION VERSE ecosystem.</p>
+    <div><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/white-paper.html">White Paper</a></div>
+    <small>© <span id="year"></span> ZXAION VERSE. All rights reserved.</small>
+  </footer>
+  <script src="/assets/js/app.js?v=20261205-editorial3d" defer></script>
 </body>
 </html>
