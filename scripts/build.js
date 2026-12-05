@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const out = path.join(root, 'dist');
-const ignored = new Set(['.git', 'node_modules', 'dist', '.github']);
+const ignored = new Set(['.git', 'node_modules', 'dist', '.github', 'server.js', 'package.json', 'package-lock.json', '.env', '.env.example']);
 function copy(source, target) {
   fs.mkdirSync(target, { recursive: true });
   for (const entry of fs.readdirSync(source, { withFileTypes: true })) {
