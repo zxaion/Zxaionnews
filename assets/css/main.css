@@ -31,3 +31,13 @@
 @keyframes manifesto-glow{from{background-position:0% 50%}to{background-position:100% 50%}}
 @media(hover:none){.article-card:hover{transform:none;box-shadow:none}.article-card:hover .art-symbol,.article-card:hover .product-glyph{transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.js-reveal{opacity:1;transform:none}}
+
+
+/* Hero motion v2: visible orbit markers and explicit animation layers. */
+.hero-core{animation:hero-float 4.5s ease-in-out infinite!important;will-change:transform}
+.hero-art .orbit{will-change:transform;transform-origin:50% 50%}
+.hero-art .orbit-one{animation:orbit-drift 14s linear infinite!important}
+.hero-art .orbit-two{animation:orbit-drift-reverse 19s linear infinite!important}
+.hero-art .orbit::after{content:"";position:absolute;left:50%;top:-5px;width:9px;height:9px;border-radius:50%;background:#d8ceff;box-shadow:0 0 8px 3px #b6a0ff,0 0 22px 6px #8b70ff88}
+.hero-art .orbit-two::after{width:6px;height:6px;top:auto;left:auto;right:13%;bottom:13%;background:#fff;box-shadow:0 0 8px 3px #a78bfa,0 0 20px 5px #8b70ff88}
+.live-dot{animation:live-pulse 1.6s ease-in-out infinite!important}
