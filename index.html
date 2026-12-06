@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#05040c">
+  <meta name="theme-color" content="#06070b">
   <meta name="description" content="ZXAION VERSE — A unified ecosystem of creativity, technology, and infinite possibilities. Official updates, gallery, AI music, digital store, publications, and community.">
   <meta property="og:title" content="ZXAION VERSE — Build. Create. Connect.">
   <meta property="og:description" content="A unified ecosystem of creativity, technology, and infinite possibilities.">
   <link rel="canonical" href="https://znews.pages.dev/">
   <link rel="icon" href="/assets/aistudio/05-hex-tech_533f1897.png" type="image/png">
-  <link rel="stylesheet" href="/assets/css/main.css?v=20261206-obsidian">
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261206-layer2">
   <title>ZXAION VERSE — Build. Create. Connect.</title>
   <script type="importmap">
   {
@@ -23,9 +23,9 @@
   {"@context":"https://schema.org","@type":"Organization","name":"ZXAION VERSE","url":"https://znews.pages.dev/","logo":"https://znews.pages.dev/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png"}
   </script>
 </head>
-<body class="obsidian-body">
+<body>
   <!-- ======================================================================
-       OPENING BRAND INTRO OVERLAY
+       LAYER 0: OPENING BRAND ANIMATION
        ====================================================================== -->
   <div id="opening-intro" class="opening-stage" role="region" aria-label="ZXAION VERSE opening animation">
     <div class="opening-inner">
@@ -48,62 +48,6 @@
     </div>
   </div>
 
-  <!-- ======================================================================
-       FIXED OBSIDIAN GLASS TOP NAVIGATION BAR
-       ====================================================================== -->
-  <header id="site-header" class="site-header site-header--obsidian">
-    <div class="obs-header-inner">
-      <a class="obs-brand" href="#hero" aria-label="ZXAION VERSE Home">
-        <img
-          src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png"
-          alt="ZXAION VERSE Logo"
-          width="42"
-          height="42"
-        >
-        <span class="obs-brand-text">
-          <strong>ZXAION</strong>
-          <small>V E R S E</small>
-        </span>
-      </a>
-
-      <nav id="primary-nav" class="obs-nav" aria-label="Primary navigation">
-        <a class="is-active" href="#zx-gallery">Updates</a>
-        <a href="/white-paper.html">White Paper</a>
-        <a href="/faq.html">FAQ</a>
-      </nav>
-
-      <div class="obs-header-actions">
-        <button
-          id="header-search-btn"
-          class="obs-icon-btn"
-          type="button"
-          data-open-search
-          aria-label="Search ecosystem"
-          aria-haspopup="dialog"
-          aria-controls="hero-search-modal"
-        >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-            <circle cx="11" cy="11" r="6.8"></circle>
-            <path d="m19.5 19.5-3.4-3.4"></path>
-          </svg>
-        </button>
-
-        <button
-          id="hero-menu-btn"
-          class="obs-icon-btn"
-          type="button"
-          aria-label="Open ecosystem menu"
-          aria-expanded="false"
-          aria-controls="hero-menu-drawer"
-        >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16"></path>
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
   <!-- Search Modal & Slide-Over Directory Drawer -->
   <div id="hero-search-modal" class="overlay-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" hidden>
     <div class="overlay-backdrop" data-close-overlay></div>
@@ -113,7 +57,7 @@
         <button class="overlay-close" type="button" data-close-overlay aria-label="Close search">✕</button>
       </div>
       <label for="ecosystem-search-input" class="sr-only">Cari produk atau halaman</label>
-      <input id="ecosystem-search-input" class="overlay-search-input" type="search" placeholder="Cari ZX Gallery, ZAUDIO, ZSTORE, Z-AI, White Paper..." autocomplete="off">
+      <input id="ecosystem-search-input" class="overlay-search-input" type="search" placeholder="Cari ZX Gallery, ZAUDIO, ZXStore, ZXAION AI, White Paper..." autocomplete="off">
       <ul id="ecosystem-search-results" class="overlay-results"></ul>
     </div>
   </div>
@@ -127,17 +71,18 @@
       </div>
       <nav class="drawer-links">
         <a href="#hero" data-close-overlay>01. Overview</a>
-        <a href="#zx-gallery" data-close-overlay>02. ZX Gallery</a>
-        <a href="#zaudio" data-close-overlay>03. ZAUDIO</a>
-        <a href="#zxaion-apps" data-close-overlay>04. ZXAION App</a>
-        <a href="#zxstore" data-close-overlay>05. ZStore</a>
-        <a href="#zebooks" data-close-overlay>06. ZE-Book</a>
+        <a href="#ecosystem-carousel" data-close-overlay>02. Ecosystem Citadel</a>
+        <a href="#zx-gallery" data-close-overlay>03. ZX Gallery</a>
+        <a href="#zaudio" data-close-overlay>04. ZAUDIO</a>
+        <a href="#zxstore" data-close-overlay>05. ZXStore</a>
+        <a href="#zebooks" data-close-overlay>06. ZE-books</a>
         <a href="#zfootage" data-close-overlay>07. ZFootage</a>
-        <a href="#zai" data-close-overlay>08. Z-AI</a>
-        <a href="#community" data-close-overlay>09. Community</a>
-        <a href="#creator-culture" data-close-overlay>10. Creator Culture</a>
-        <a href="#manifesto" data-close-overlay>11. Manifesto</a>
-        <a href="#newsletter" data-close-overlay>12. Newsletter</a>
+        <a href="#zai" data-close-overlay>08. ZXAION AI</a>
+        <a href="#zxaion-apps" data-close-overlay>09. ZxaionApplications</a>
+        <a href="#community" data-close-overlay>10. Community</a>
+        <a href="#creator-culture" data-close-overlay>11. Creator Culture</a>
+        <a href="#manifesto" data-close-overlay>12. Manifesto</a>
+        <a href="#newsletter" data-close-overlay>13. Newsletter</a>
         <a href="/white-paper.html">White Paper ↗</a>
         <a href="/faq.html">FAQ ↗</a>
         <a href="/about.html">About ↗</a>
@@ -146,740 +91,774 @@
   </aside>
 
   <!-- ======================================================================
-       LAYER 1 HERO: OBSIDIAN PLANET HORIZON + VIOLET SILK RIBBONS
+       MAIN STICKY WIPE STACK
        ====================================================================== -->
-  <section id="hero" class="obs-hero" aria-label="ZXAION VERSE Introduction">
-    <div class="obs-hero-backdrop" aria-hidden="true">
-      <video
-        id="hero-bg-video"
-        class="obs-hero-video"
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="metadata"
-        poster="/assets/aistudio/1681d085-2021-49b5-a010-c1ea1178d394_f4a36cab.png"
-      >
-        <source src="/assets/aistudio/New_Project__C827F74__cd95c769.mp4" type="video/mp4">
-      </video>
-      <img
-        class="obs-hero-mobile-img"
-        src="/assets/aistudio/1681d085-2021-49b5-a010-c1ea1178d394_f4a36cab.png"
-        alt=""
-      >
-      <div class="obs-planet-horizon"></div>
-      <div class="obs-hero-scrim"></div>
-      <svg class="obs-hero-ribbons" viewBox="0 0 1440 760" preserveAspectRatio="none" fill="none">
-        <defs>
-          <linearGradient id="hero-rib-1" x1="0" y1="300" x2="1440" y2="120" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#9333ea" stop-opacity="0"/>
-            <stop offset="35%" stop-color="#a855f7" stop-opacity="0.45"/>
-            <stop offset="72%" stop-color="#e9d5ff" stop-opacity="0.65"/>
-            <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
-          </linearGradient>
-          <linearGradient id="hero-rib-2" x1="100" y1="540" x2="1440" y2="380" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.1"/>
-            <stop offset="45%" stop-color="#c084fc" stop-opacity="0.5"/>
-            <stop offset="100%" stop-color="#9333ea" stop-opacity="0.05"/>
-          </linearGradient>
-        </defs>
-        <path d="M-80 210C240 420 580 430 960 220C1180 98 1340 60 1520 40" stroke="url(#hero-rib-1)" stroke-width="46" stroke-linecap="round"/>
-        <path d="M-40 245C290 455 620 460 990 250C1210 125 1350 92 1520 75" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
-        <path d="M-60 585C280 510 560 565 890 480C1140 416 1320 330 1510 265" stroke="url(#hero-rib-2)" stroke-width="58" stroke-linecap="round"/>
-        <path d="M-60 592C280 520 560 572 895 492C1145 432 1320 350 1510 288" stroke="rgba(233,213,255,0.28)" stroke-width="2"/>
-      </svg>
-      <svg class="obs-mountain-ridge" viewBox="0 0 1440 220" preserveAspectRatio="none">
-        <path d="M0 220V145L110 112L215 136L355 96L470 132L610 148L740 132L860 156L1010 118L1140 86L1275 110L1380 82L1440 98V220H0Z" fill="#06050e"/>
-        <path d="M0 145L110 112L215 136L355 96L470 132L610 148L740 132L860 156L1010 118L1140 86L1275 110L1380 82L1440 98" fill="none" stroke="rgba(168,85,247,0.28)" stroke-width="1.5"/>
-      </svg>
-    </div>
-
-    <div class="obs-container obs-hero-grid">
-      <!-- Left Editorial Column (Preserving Masked Line-by-Line Slide-Up Reveal) -->
-      <div class="obs-hero-copy">
-        <div class="reveal-mask">
-          <p class="obs-hero-kicker reveal-line" data-reveal-line="0">ZXAION VERSE</p>
-        </div>
-        <h1 id="hero-headline" class="obs-hero-title">
-          <span class="reveal-mask"><span class="reveal-line" data-reveal-line="1">Build. Create.</span></span>
-          <span class="reveal-mask"><span class="reveal-line" data-reveal-line="2"><em>Connect.</em></span></span>
-        </h1>
-        <p id="hero-subheadline" class="obs-hero-sub">
-          <span class="reveal-mask"><span class="reveal-line" data-reveal-line="3">A unified ecosystem of creativity, technology,</span></span>
-          <span class="reveal-mask"><span class="reveal-line" data-reveal-line="4">and infinite possibilities.</span></span>
-        </p>
-        <div class="obs-hero-cta-wrap">
-          <div class="reveal-mask reveal-mask--cta">
-            <div class="reveal-line" data-reveal-line="5">
-              <a class="obs-pill-btn obs-pill-btn--outline" href="#zx-gallery">
-                <span>Explore More</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right Hero Brand Crest Display -->
-      <div class="obs-hero-crest">
-        <div class="obs-crest-glow" aria-hidden="true"></div>
-        <img
-          class="obs-crest-mark"
-          src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png"
-          alt="ZXAION VERSE Emblem"
-          width="380"
-          height="240"
+  <main id="wipe-main">
+    <!-- ====================================================================
+         LAYER 1 (HERO): CINEMATIC VIDEO (DESKTOP) / ARTWORK (MOBILE)
+         ==================================================================== -->
+    <section id="hero" class="hero-layer wipe-section" data-wipe-index="0" aria-label="ZXAION VERSE Overview">
+      <div class="hero-media" aria-hidden="true">
+        <video
+          id="hero-bg-video"
+          class="hero-bg-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="/assets/aistudio/1681d085-2021-49b5-a010-c1ea1178d394_f4a36cab.png"
         >
-        <div class="obs-crest-wordmark">
-          <strong>ZXAION</strong>
-          <span>VERSE</span>
-        </div>
+          <source src="/assets/aistudio/New_Project__C827F74__cd95c769.mp4" type="video/mp4">
+        </video>
+        <img
+          class="hero-bg-mobile"
+          src="/assets/aistudio/1681d085-2021-49b5-a010-c1ea1178d394_f4a36cab.png"
+          alt=""
+        >
+        <div class="hero-scrim"></div>
       </div>
-    </div>
 
-    <a class="obs-scroll-mouse" href="#ecosystem-carousel" aria-label="Scroll to explore">
-      <svg viewBox="0 0 22 34" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-        <rect x="1" y="1" width="20" height="32" rx="10"></rect>
-        <circle cx="11" cy="10" r="1.8" fill="currentColor"></circle>
-        <path d="m8 21 3 3 3-3"></path>
-      </svg>
-    </a>
-  </section>
-
-  <!-- ======================================================================
-       HORIZONTAL NAVIGATION CAROUSEL DOCK
-       ====================================================================== -->
-  <section id="ecosystem-carousel" class="obs-carousel-band" aria-label="Ecosystem Navigation">
-    <div class="obs-container">
-      <div class="obs-carousel-dock" id="carousel-3d-shell">
-        <button id="carousel-prev" class="obs-dock-arrow" type="button" aria-label="Scroll ecosystem left">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg>
-        </button>
-
-        <div id="carousel-viewport" class="obs-dock-viewport" tabindex="0" aria-label="Geser horizontal kanal ekosistem">
-          <div id="carousel-track" class="obs-dock-track">
-            <div class="carousel-group obs-dock-group">
-              <a class="carousel-item is-active" href="#zx-gallery">
-                <span class="carousel-item-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H4Zm11.5 3.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM4.5 16.5l4.2-5 3.3 3.8 2.4-2.8 5.1 4H4.5Z"/></svg>
-                </span>
-                <span class="carousel-item-label">ZX Gallery</span>
-              </a>
-              <a class="carousel-item" href="#zxstore">
-                <span class="carousel-item-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 7V6a3.5 3.5 0 1 1 7 0v1H19a1.5 1.5 0 0 1 1.49 1.65l-1.1 10A2 2 0 0 1 17.4 20.5H6.6a2 2 0 0 1-1.99-1.85l-1.1-10A1.5 1.5 0 0 1 5 7h3.5Zm2 0h3V6a1.5 1.5 0 0 0-3 0v1Z"/></svg>
-                </span>
-                <span class="carousel-item-label">ZXStore</span>
-              </a>
-              <a class="carousel-item" href="#zaudio">
-                <span class="carousel-item-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>
-                </span>
-                <span class="carousel-item-label">ZAUDIO</span>
-              </a>
-              <a class="carousel-item" href="#zai">
-                <span class="carousel-item-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(90 12 12)"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/></svg>
-                </span>
-                <span class="carousel-item-label">ZXAION AI</span>
-              </a>
-              <a class="carousel-item" href="#zebooks">
-                <span class="carousel-item-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H11v15.2a13.4 13.4 0 0 0-6.5-1.2H4a1 1 0 0 1-1-1V5.5Zm10 13.7V4h6.5A1.5 1.5 0 0 1 21 5.5V17a1 1 0 0 1-1 1h-.5c-2.2 0-4.4.4-6.5 1.2Z"/></svg>
-                </span>
-                <span class="carousel-item-label">ZE-books</span>
-              </a>
-              <a class="carousel-item" href="#zfootage">
-                <span class="carousel-item-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5.2v13.6a1 1 0 0 0 1.52.85l10.8-6.8a1 1 0 0 0 0-1.7L8.52 4.35A1 1 0 0 0 7 5.2Z"/></svg>
-                </span>
-                <span class="carousel-item-label">ZFootage</span>
-              </a>
-              <a class="carousel-item" href="#zxaion-apps">
-                <span class="carousel-item-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg>
-                </span>
-                <span class="carousel-item-label">ZxaionApplications</span>
-              </a>
-              <a class="carousel-item" href="#community">
-                <span class="carousel-item-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-6 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm12 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm-6 1c-2.9 0-5 1.6-5 3.8V19h10v-2.2c0-2.2-2.1-3.8-5-3.8Zm-6.8 1.1c-2 0-3.2 1.1-3.2 2.7V19h4v-2.3c0-1 .3-1.9.9-2.6-.5 0-1.1 0-1.7 0Zm13.6 0c-.6 0-1.2 0-1.7 0 .6.7.9 1.6.9 2.6V19h4v-2.2c0-1.6-1.2-2.7-3.2-2.7Z"/></svg>
-                </span>
-                <span class="carousel-item-label">Community</span>
-              </a>
-              <a class="carousel-item" href="#creator-culture">
-                <span class="carousel-item-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5 14.8 9.2 21.5 12l-6.7 2.8L12 21.5l-2.8-6.7L2.5 12l6.7-2.8L12 2.5Zm0 7.2a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6Z"/></svg>
-                </span>
-                <span class="carousel-item-label">Creator Culture</span>
-              </a>
-            </div>
-
-            <div class="carousel-group obs-dock-group" aria-hidden="true">
-              <a class="carousel-item" href="#zx-gallery" tabindex="-1">
-                <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H4Zm11.5 3.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM4.5 16.5l4.2-5 3.3 3.8 2.4-2.8 5.1 4H4.5Z"/></svg></span>
-                <span class="carousel-item-label">ZX Gallery</span>
-              </a>
-              <a class="carousel-item" href="#zxstore" tabindex="-1">
-                <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 7V6a3.5 3.5 0 1 1 7 0v1H19a1.5 1.5 0 0 1 1.49 1.65l-1.1 10A2 2 0 0 1 17.4 20.5H6.6a2 2 0 0 1-1.99-1.85l-1.1-10A1.5 1.5 0 0 1 5 7h3.5Zm2 0h3V6a1.5 1.5 0 0 0-3 0v1Z"/></svg></span>
-                <span class="carousel-item-label">ZXStore</span>
-              </a>
-              <a class="carousel-item" href="#zaudio" tabindex="-1">
-                <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg></span>
-                <span class="carousel-item-label">ZAUDIO</span>
-              </a>
-              <a class="carousel-item" href="#zai" tabindex="-1">
-                <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(90 12 12)"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/></svg></span>
-                <span class="carousel-item-label">ZXAION AI</span>
-              </a>
-              <a class="carousel-item" href="#zebooks" tabindex="-1">
-                <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H11v15.2a13.4 13.4 0 0 0-6.5-1.2H4a1 1 0 0 1-1-1V5.5Zm10 13.7V4h6.5A1.5 1.5 0 0 1 21 5.5V17a1 1 0 0 1-1 1h-.5c-2.2 0-4.4.4-6.5 1.2Z"/></svg></span>
-                <span class="carousel-item-label">ZE-books</span>
-              </a>
-              <a class="carousel-item" href="#zfootage" tabindex="-1">
-                <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5.2v13.6a1 1 0 0 0 1.52.85l10.8-6.8a1 1 0 0 0 0-1.7L8.52 4.35A1 1 0 0 0 7 5.2Z"/></svg></span>
-                <span class="carousel-item-label">ZFootage</span>
-              </a>
-              <a class="carousel-item" href="#zxaion-apps" tabindex="-1">
-                <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg></span>
-                <span class="carousel-item-label">ZxaionApplications</span>
-              </a>
-              <a class="carousel-item" href="#community" tabindex="-1">
-                <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-6 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm12 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm-6 1c-2.9 0-5 1.6-5 3.8V19h10v-2.2c0-2.2-2.1-3.8-5-3.8Zm-6.8 1.1c-2 0-3.2 1.1-3.2 2.7V19h4v-2.3c0-1 .3-1.9.9-2.6-.5 0-1.1 0-1.7 0Zm13.6 0c-.6 0-1.2 0-1.7 0 .6.7.9 1.6.9 2.6V19h4v-2.2c0-1.6-1.2-2.7-3.2-2.7Z"/></svg></span>
-                <span class="carousel-item-label">Community</span>
-              </a>
-              <a class="carousel-item" href="#creator-culture" tabindex="-1">
-                <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5 14.8 9.2 21.5 12l-6.7 2.8L12 21.5l-2.8-6.7L2.5 12l6.7-2.8L12 2.5Zm0 7.2a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6Z"/></svg></span>
-                <span class="carousel-item-label">Creator Culture</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <button id="carousel-next" class="obs-dock-arrow" type="button" aria-label="Scroll ecosystem right">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <main id="wipe-main" class="obs-main">
-    <!-- Global ambient flowing violet ribbon layer -->
-    <div class="obs-flow-ribbons" aria-hidden="true"></div>
-
-    <!-- ====================================================================
-         BAND 1: ZX GALLERY SHOWCASE + 3 VISUAL PANELS + SOCIAL BAR
-         ==================================================================== -->
-    <section id="zx-gallery" class="obs-section obs-gallery-band">
-      <div class="obs-container">
-        <div class="obs-gallery-grid">
-          <div class="obs-gallery-copy js-reveal">
-            <span class="obs-kicker">ZX GALLERY</span>
-            <h2>Explore Our<br>Latest Works</h2>
-            <p>A showcase of creativity from the ZXAION community.</p>
-            <a class="obs-pill-btn obs-pill-btn--outline" data-link-key="zxGalleryWeb" href="https://zxaionverse.site">
-              <span>View Gallery</span>
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
-
-          <div class="obs-gallery-showcase js-reveal">
-            <div class="obs-gallery-cards-row" id="zx-gallery-stage">
-              <!-- Card 1: Violet Crystal Lotus Artwork -->
-              <article class="obs-art-frame obs-art-frame--lotus" data-gallery-slot="0">
-                <svg class="obs-art-svg" viewBox="0 0 360 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-                  <defs>
-                    <radialGradient id="lotus-bg" cx="50%" cy="62%" r="65%">
-                      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.72"/>
-                      <stop offset="48%" stop-color="#581c87" stop-opacity="0.75"/>
-                      <stop offset="100%" stop-color="#070511"/>
-                    </radialGradient>
-                    <linearGradient id="petal-g" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stop-color="#f3e8ff"/>
-                      <stop offset="45%" stop-color="#a855f7"/>
-                      <stop offset="100%" stop-color="#2e1065"/>
-                    </linearGradient>
-                  </defs>
-                  <rect width="360" height="225" fill="url(#lotus-bg)"/>
-                  <g transform="translate(180 185)" opacity="0.92">
-                    <path d="M0 0 C-26 -55 -22 -125 0 -162 C22 -125 26 -55 0 0Z" fill="url(#petal-g)"/>
-                    <path d="M-8 0 C-56 -48 -78 -110 -58 -150 C-18 -118 -4 -60 -8 0Z" fill="url(#petal-g)" opacity="0.88"/>
-                    <path d="M8 0 C56 -48 78 -110 58 -150 C18 -118 4 -60 8 0Z" fill="url(#petal-g)" opacity="0.88"/>
-                    <path d="M-14 0 C-88 -34 -128 -86 -112 -124 C-60 -100 -24 -52 -14 0Z" fill="url(#petal-g)" opacity="0.74"/>
-                    <path d="M14 0 C88 -34 128 -86 112 -124 C60 -100 24 -52 14 0Z" fill="url(#petal-g)" opacity="0.74"/>
-                    <path d="M-20 0 C-112 -12 -156 -48 -148 -84 C-92 -72 -42 -36 -20 0Z" fill="url(#petal-g)" opacity="0.58"/>
-                    <path d="M20 0 C112 -12 156 -48 148 -84 C92 -72 42 -36 20 0Z" fill="url(#petal-g)" opacity="0.58"/>
-                  </g>
-                  <ellipse cx="180" cy="195" rx="145" ry="22" fill="rgba(192,132,252,0.22)"/>
-                </svg>
-                <span class="obs-art-label">Crystal Lotus · Vol. 01</span>
-              </article>
-
-              <!-- Card 2: Amethyst Crystal Cluster Horizon -->
-              <article class="obs-art-frame obs-art-frame--crystal" data-gallery-slot="1">
-                <svg class="obs-art-svg" viewBox="0 0 360 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-                  <defs>
-                    <radialGradient id="crys-sky" cx="50%" cy="68%" r="72%">
-                      <stop offset="0%" stop-color="#e9d5ff" stop-opacity="0.72"/>
-                      <stop offset="40%" stop-color="#7c3aed" stop-opacity="0.7"/>
-                      <stop offset="100%" stop-color="#06040f"/>
-                    </radialGradient>
-                    <linearGradient id="shard-a" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stop-color="#f5f3ff"/>
-                      <stop offset="50%" stop-color="#9333ea"/>
-                      <stop offset="100%" stop-color="#1e0b36"/>
-                    </linearGradient>
-                  </defs>
-                  <rect width="360" height="225" fill="url(#crys-sky)"/>
-                  <g fill="url(#shard-a)" stroke="rgba(243,232,255,0.45)" stroke-width="0.9">
-                    <polygon points="150,220 182,42 214,220"/>
-                    <polygon points="105,220 128,78 164,220" opacity="0.88"/>
-                    <polygon points="196,220 236,68 265,220" opacity="0.9"/>
-                    <polygon points="56,220 84,116 122,220" opacity="0.76"/>
-                    <polygon points="242,220 282,110 315,220" opacity="0.74"/>
-                    <polygon points="168,220 202,94 234,220" opacity="0.82"/>
-                  </g>
-                </svg>
-                <span class="obs-art-label">Obsidian Spire · Vol. 02</span>
-              </article>
-
-              <!-- Card 3: Luminous Flowing Violet Silk Wave -->
-              <article class="obs-art-frame obs-art-frame--wave" data-gallery-slot="2">
-                <svg class="obs-art-svg" viewBox="0 0 360 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-                  <defs>
-                    <linearGradient id="silk-bg" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stop-color="#13092b"/>
-                      <stop offset="55%" stop-color="#3b0764"/>
-                      <stop offset="100%" stop-color="#05040d"/>
-                    </linearGradient>
-                    <linearGradient id="silk-flow" x1="0" y1="0" x2="1" y2="0.4">
-                      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.35"/>
-                      <stop offset="50%" stop-color="#d8b4fe" stop-opacity="0.92"/>
-                      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.3"/>
-                    </linearGradient>
-                  </defs>
-                  <rect width="360" height="225" fill="url(#silk-bg)"/>
-                  <path d="M-20 135 C75 40 165 185 265 92 C310 50 345 45 385 68 L385 155 C315 110 250 185 160 170 C90 158 35 125 -20 175Z" fill="url(#silk-flow)" opacity="0.72"/>
-                  <path d="M-20 112 C80 28 175 165 280 72 C322 35 352 40 385 52" fill="none" stroke="rgba(255,255,255,0.68)" stroke-width="2"/>
-                  <path d="M-20 165 C95 95 190 205 305 118 C340 92 365 95 385 110" fill="none" stroke="rgba(192,132,252,0.72)" stroke-width="3"/>
-                </svg>
-                <span class="obs-art-label">Ether Ribbon · Vol. 03</span>
-              </article>
-            </div>
-
-            <div class="obs-gallery-arrows">
-              <button id="gallery-slide-prev" class="obs-circle-btn" type="button" aria-label="Previous gallery showcase">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
-              </button>
-              <button id="gallery-slide-next" class="obs-circle-btn" type="button" aria-label="Next gallery showcase">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <div class="obs-gallery-dots" id="gallery-dots" role="tablist" aria-label="Gallery showcase slides">
-          <button class="obs-dot is-active" type="button" data-gallery-dot="0" aria-label="Gallery set 1" aria-selected="true"></button>
-          <button class="obs-dot" type="button" data-gallery-dot="1" aria-label="Gallery set 2" aria-selected="false"></button>
-          <button class="obs-dot" type="button" data-gallery-dot="2" aria-label="Gallery set 3" aria-selected="false"></button>
-          <button class="obs-dot" type="button" data-gallery-dot="3" aria-label="Gallery set 4" aria-selected="false"></button>
-          <button class="obs-dot" type="button" data-gallery-dot="4" aria-label="Gallery set 5" aria-selected="false"></button>
-        </div>
-
-        <div class="obs-social-bar" aria-label="ZX Gallery social channels">
-          <a class="obs-social-icon" data-link-key="tiktok" href="https://www.tiktok.com/@zxaionofficial?_r=1&_t=ZS-9Bymc9J5AEK" aria-label="TikTok">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.7a8.18 8.18 0 0 0 4.76 1.52V6.78a4.83 4.83 0 0 1-1-.09Z"/></svg>
-          </a>
-          <a class="obs-social-icon" data-link-key="pinterest" href="https://pin.it/2i31HFNb1" aria-label="Pinterest">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.64 19.31c-.05-.83-.1-2.1.02-3 .11-.82.7-5.2.7-5.2s-.18-.36-.18-.89c0-.83.48-1.45 1.08-1.45.51 0 .76.38.76.84 0 .51-.33 1.28-.5 1.99-.14.6.3 1.09.89 1.09 1.07 0 1.89-1.13 1.89-2.76 0-1.44-1.04-2.45-2.52-2.45-1.72 0-2.73 1.29-2.73 2.62 0 .52.2 1.08.45 1.38.05.06.06.11.04.17-.05.19-.15.6-.17.68-.03.11-.09.14-.21.08-.78-.36-1.27-1.5-1.27-2.41 0-1.96 1.43-3.77 4.11-3.77 2.16 0 3.84 1.54 3.84 3.6 0 2.15-1.35 3.88-3.23 3.88-.63 0-1.22-.33-1.43-.71l-.39 1.48c-.14.54-.52 1.22-.77 1.63A10 10 0 1 0 12 2Z"/></svg>
-          </a>
-          <a class="obs-social-icon" data-link-key="deviantart" href="https://www.deviantart.com" aria-label="DeviantArt">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.18 2h-4.08l-.41.41-1.93 3.68-.61.41H5.82v5.6h3.4l.3.37-3.7 7.12V22h4.08l.41-.41 1.93-3.68.61-.41h5.33v-5.6h-3.4l-.3-.37 3.7-7.12V2Z"/></svg>
-          </a>
-          <a class="obs-social-icon" data-link-key="pixabay" href="https://pixabay.com" aria-label="Pixabay">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 4A2.5 2.5 0 0 0 4 6.5v13h3.2v-4.2h4.6a5.4 5.4 0 0 0 0-10.8H6.5Zm.7 3.1h4.4a2.3 2.3 0 0 1 0 4.6H7.2V7.1Z"/></svg>
-          </a>
-          <a class="obs-social-icon" data-link-key="instagram" href="https://www.instagram.com/zxaion_official?lqvp=MWx3Mjd2a2ZucmM0OA==" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-          </a>
-          <a class="obs-social-icon" data-link-key="facebook" href="https://www.facebook.com/share/1541fyz94Xi/" aria-label="Facebook">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12A22.7 22.7 0 0 0 14.31 4c-2.46 0-4.14 1.5-4.14 4.25v2.35H7.4v3.2h2.77V22h3.33Z"/></svg>
-          </a>
-          <a class="obs-social-icon obs-social-icon--zv" data-link-key="zxGalleryWeb" href="https://zxaionverse.site" aria-label="ZXAION Gallery Official Site">
-            <img src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png" alt="ZXAION">
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         BAND 2: DUAL SHOWCASE CARDS (ZAUDIO + ZXAION APP)
-         ==================================================================== -->
-    <section class="obs-section obs-dual-band">
-      <div class="obs-container obs-dual-grid">
-        <!-- Left Card: ZAUDIO -->
-        <article id="zaudio" class="obs-glass-card obs-dual-card obs-zaudio-card js-reveal">
-          <div class="obs-zaudio-visual" aria-hidden="true">
-            <svg class="obs-headphone-svg" viewBox="0 0 240 240" fill="none">
-              <defs>
-                <radialGradient id="hp-glow" cx="52%" cy="54%" r="48%">
-                  <stop offset="0%" stop-color="#a855f7" stop-opacity="0.65"/>
-                  <stop offset="100%" stop-color="#090714" stop-opacity="0"/>
-                </radialGradient>
-                <linearGradient id="hp-band" x1="40" y1="30" x2="200" y2="170" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#e2e8f0"/>
-                  <stop offset="45%" stop-color="#312e81"/>
-                  <stop offset="100%" stop-color="#a855f7"/>
-                </linearGradient>
-                <linearGradient id="hp-cup" x1="70" y1="90" x2="180" y2="210" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#2e1065"/>
-                  <stop offset="55%" stop-color="#0b0816"/>
-                  <stop offset="100%" stop-color="#7c3aed"/>
-                </linearGradient>
-              </defs>
-              <circle cx="122" cy="126" r="102" fill="url(#hp-glow)"/>
-              <path d="M46 130C46 68 88 28 140 28C184 28 212 62 212 114" stroke="url(#hp-band)" stroke-width="18" stroke-linecap="round"/>
-              <path d="M54 128C54 76 90 40 138 40C176 40 202 68 202 110" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round"/>
-              <!-- Back Earcup -->
-              <ellipse cx="188" cy="144" rx="28" ry="42" transform="rotate(-12 188 144)" fill="#130c29" stroke="#7c3aed" stroke-width="2"/>
-              <!-- Main Earcup -->
-              <ellipse cx="94" cy="152" rx="44" ry="56" transform="rotate(-14 94 152)" fill="url(#hp-cup)" stroke="rgba(216,180,254,0.65)" stroke-width="2.2"/>
-              <ellipse cx="86" cy="154" rx="28" ry="38" transform="rotate(-14 86 154)" fill="#070510" stroke="#a855f7" stroke-width="2"/>
-              <ellipse cx="84" cy="154" rx="18" ry="25" transform="rotate(-14 84 154)" fill="rgba(139,92,246,0.22)" stroke="rgba(233,213,255,0.4)" stroke-width="1"/>
-            </svg>
-          </div>
-
-          <div class="obs-zaudio-content">
-            <span class="obs-kicker">ZAUDIO</span>
-            <h3>Listen to<br>ZXAION Music</h3>
-            <p>AI-generated music, crafted by ZXAION.</p>
-
-            <div id="zaudio-deck" class="obs-audio-deck">
-              <button id="zaudio-toggle" class="obs-play-circle" type="button" aria-label="Play ZAUDIO AI Synth Preview">
-                <svg class="obs-icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
-                <svg class="obs-icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7V5Zm6.5 0H17v14h-3.5V5Z"/></svg>
-                <span id="zaudio-play-label" class="sr-only">Play Preview</span>
-              </button>
-
-              <div class="obs-waveform" role="group" aria-label="Audio track selector">
-                <button class="obs-wave-bar is-active" type="button" data-track-idx="0" aria-label="Track 1 Horizon Resonance"></button>
-                <button class="obs-wave-bar" type="button" data-track-idx="1" aria-label="Track 2 Violet Drift Sequence"></button>
-                <button class="obs-wave-bar" type="button" data-track-idx="2" aria-label="Track 3 Kinetic Verse Pulse"></button>
-                <span class="obs-wave-bar obs-wave-bar--s1" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s2" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s3" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s4" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s5" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s6" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s7" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s8" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s9" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s10" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s11" aria-hidden="true"></span>
-                <span class="obs-wave-bar obs-wave-bar--s12" aria-hidden="true"></span>
-              </div>
-            </div>
-            <p id="zaudio-now-title" class="obs-track-caption">Horizon Resonance (AI Synth Preview)</p>
-
-            <a class="obs-pill-btn obs-pill-btn--outline obs-pill-btn--sm" data-link-key="zaudioWeb" href="https://zxaudio.pages.dev">
-              <span>Listen Now</span>
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
-        </article>
-
-        <!-- Right Card: ZXAION APP -->
-        <article id="zxaion-apps" class="obs-glass-card obs-dual-card obs-app-card js-reveal">
-          <div class="obs-app-content">
-            <span class="obs-kicker">ZXAION APP</span>
-            <h3>Take ZXAION<br>Anywhere</h3>
-            <p>Experience the next level with our mobile app.</p>
-            <a class="obs-pill-btn obs-pill-btn--violet" data-link-key="zxaionAppDownload" href="https://zxaionverse.site/#apps">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
-              <span>Download App</span>
-            </a>
-          </div>
-
-          <div class="obs-phones-stage" aria-hidden="true">
-            <div class="obs-phone obs-phone--back">
-              <div class="obs-phone-screen">
-                <div class="obs-phone-wave"></div>
-                <img src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png" alt="">
-                <span>ZXAION</span>
-              </div>
-            </div>
-            <div class="obs-phone obs-phone--front">
-              <div class="obs-phone-notch"></div>
-              <div class="obs-phone-screen">
-                <div class="obs-phone-wave"></div>
-                <img src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png" alt="">
-                <strong>ZXAION</strong>
-                <small>VERSE</small>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         BAND 3: 4-COLUMN COMPACT ECOSYSTEM GRID (ZSTORE, ZE-BOOK, ZFOOTAGE, Z-AI)
-         ==================================================================== -->
-    <section class="obs-section obs-quad-band" aria-label="ZXAION Core Tools">
-      <div class="obs-container obs-quad-grid">
-        <article id="zxstore" class="obs-glass-card obs-mini-card js-reveal">
-          <div class="obs-mini-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="9" cy="19" r="1.4" fill="currentColor"/><circle cx="17" cy="19" r="1.4" fill="currentColor"/><path d="M3 4h2.5l2.1 10.5h10.2l2.1-7.5H6.2"/></svg>
-          </div>
-          <h3>ZSTORE</h3>
-          <p>Official Store &amp; News</p>
-          <a class="obs-text-link" data-link-key="zxstoreWeb" href="https://zxaionverse.site/#zxstore">Shop Now →</a>
-        </article>
-
-        <article id="zebooks" class="obs-glass-card obs-mini-card js-reveal">
-          <div class="obs-mini-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H11v15.2a13.4 13.4 0 0 0-6.5-1.2H4a1 1 0 0 1-1-1V5.5Zm10 13.7V4h6.5A1.5 1.5 0 0 1 21 5.5V17a1 1 0 0 1-1 1h-.5c-2.2 0-4.4.4-6.5 1.2Z"/></svg>
-          </div>
-          <h3>ZE-BOOK</h3>
-          <p>Read. Learn. Grow.</p>
-          <a class="obs-text-link" data-link-key="zebooksWeb" href="https://zxaionverse.site/#zebooks">Explore →</a>
-        </article>
-
-        <article id="zfootage" class="obs-glass-card obs-mini-card js-reveal">
-          <div class="obs-mini-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M3 8l18-3.5M7.5 7.1l2-3M13.5 6l2-3"/></svg>
-          </div>
-          <h3>ZFOOTAGE</h3>
-          <p>Premium Visuals</p>
-          <a class="obs-text-link" data-link-key="zfootageWeb" href="https://zxaionverse.site/#zfootage">Browse →</a>
-        </article>
-
-        <article id="zai" class="obs-glass-card obs-mini-card obs-mini-card--zai js-reveal">
-          <div id="zai-3d-stage" class="obs-zai-mini-stage" aria-hidden="true">
-            <div id="zai-3d-mount" class="webgl-mount"></div>
-            <svg class="obs-mini-cube-fallback" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M12 2.5 20.5 7.2v9.6L12 21.5 3.5 16.8V7.2L12 2.5Z"/>
-              <path d="M12 2.5v19M3.5 7.2 12 12l8.5-4.8"/>
-            </svg>
-          </div>
-          <h3>Z-AI</h3>
-          <p>Smarter. Together.</p>
-          <a class="obs-text-link" data-link-key="zxaionAiWeb" href="https://zxaionverse.site/#zai">Try Now →</a>
-        </article>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         BAND 4: COMMUNITY & CREATOR CULTURE SPLIT SHOWCASE
-         ==================================================================== -->
-    <section class="obs-section obs-split-band">
-      <div class="obs-container obs-community-culture-grid">
-        <!-- Left: COMMUNITY -->
-        <div id="community" class="obs-community-block js-reveal">
-          <div class="obs-community-copy">
-            <div class="obs-discord-small" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.9-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.61 1.25a18.27 18.27 0 0 0-5.46 0 12.64 12.64 0 0 0-.62-1.25.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.9 1.52.07.07 0 0 0-.03.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.23-2a.08.08 0 0 0-.04-.11 13.1 13.1 0 0 1-1.87-.89.08.08 0 0 1-.01-.13c.13-.09.25-.19.37-.29a.08.08 0 0 1 .08-.01c3.93 1.79 8.18 1.79 12.06 0a.08.08 0 0 1 .08.01c.12.1.25.2.37.29a.08.08 0 0 1-.01.13c-.6.35-1.22.65-1.87.89a.08.08 0 0 0-.04.11c.36.7.77 1.37 1.22 2a.08.08 0 0 0 .09.03 19.83 19.83 0 0 0 6.01-3.03.08.08 0 0 0 .03-.06c.5-5.18-.84-9.68-3.55-13.66a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.96 2.42-2.16 2.42Zm7.97 0c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.95 2.42-2.16 2.42Z"/></svg>
-            </div>
-            <span class="obs-kicker">COMMUNITY</span>
-            <h2>Join Our<br>Community</h2>
-            <p>Be part of the ZXAION family.</p>
-            <a class="obs-pill-btn obs-pill-btn--outline obs-pill-btn--sm" data-link-key="discord" href="https://discord.gg/kjSmf6T2U">
-              <span>Join Discord</span>
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
-
-          <div class="obs-discord-hero-emblem" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none">
-              <defs>
-                <linearGradient id="disc-3d" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#c084fc" stop-opacity="0.78"/>
-                  <stop offset="55%" stop-color="#6d28d9" stop-opacity="0.65"/>
-                  <stop offset="100%" stop-color="#2e1065" stop-opacity="0.9"/>
-                </linearGradient>
-              </defs>
-              <path d="M20.32 4.37a19.8 19.8 0 0 0-4.9-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.61 1.25a18.27 18.27 0 0 0-5.46 0 12.64 12.64 0 0 0-.62-1.25.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.9 1.52.07.07 0 0 0-.03.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.23-2a.08.08 0 0 0-.04-.11 13.1 13.1 0 0 1-1.87-.89.08.08 0 0 1-.01-.13c.13-.09.25-.19.37-.29a.08.08 0 0 1 .08-.01c3.93 1.79 8.18 1.79 12.06 0a.08.08 0 0 1 .08.01c.12.1.25.2.37.29a.08.08 0 0 1-.01.13c-.6.35-1.22.65-1.87.89a.08.08 0 0 0-.04.11c.36.7.77 1.37 1.22 2a.08.08 0 0 0 .09.03 19.83 19.83 0 0 0 6.01-3.03.08.08 0 0 0 .03-.06c.5-5.18-.84-9.68-3.55-13.66a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.96 2.42-2.16 2.42Zm7.97 0c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.95 2.42-2.16 2.42Z" fill="url(#disc-3d)" stroke="rgba(216,180,254,0.55)" stroke-width="0.6"/>
-            </svg>
-          </div>
-        </div>
-
-        <!-- Right: CREATOR CULTURE -->
-        <div id="creator-culture" class="obs-culture-block js-reveal">
-          <div class="obs-culture-copy">
-            <span class="obs-kicker">CREATOR CULTURE</span>
-            <h2>For Creators, By Creators</h2>
-            <p>A space to share, collaborate,<br>and grow together.</p>
-            <a class="obs-pill-btn obs-pill-btn--outline obs-pill-btn--sm" href="/about.html">
-              <span>Learn More</span>
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
-
-          <div class="obs-culture-visual" aria-hidden="true">
+      <div class="hero-stage">
+        <div class="hero-topbar">
+          <a class="hero-brand" href="#hero" aria-label="ZXAION VERSE Home">
             <img
-              class="obs-culture-portrait"
-              src="/assets/aistudio/1681d085-2021-49b5-a010-c1ea1178d394_f4a36cab.png"
-              alt=""
+              src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png"
+              alt="ZXAION VERSE Logo"
+              width="48"
+              height="48"
             >
-            <svg class="obs-crystal-shards" viewBox="0 0 280 140" fill="none">
-              <defs>
-                <linearGradient id="crys-right" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#e9d5ff"/>
-                  <stop offset="45%" stop-color="#9333ea"/>
-                  <stop offset="100%" stop-color="#1e0b36"/>
-                </linearGradient>
-              </defs>
-              <g fill="url(#crys-right)" stroke="rgba(233,213,255,0.45)" stroke-width="0.9">
-                <polygon points="36,140 62,56 92,140" opacity="0.82"/>
-                <polygon points="82,140 118,32 148,140" opacity="0.92"/>
-                <polygon points="154,140 198,22 224,140"/>
-                <polygon points="205,140 248,48 278,140" opacity="0.86"/>
-              </g>
-            </svg>
+            <span class="hero-brand-text">
+              <strong>ZXAION</strong>
+              <small>V E R S E</small>
+            </span>
+          </a>
+
+          <div class="hero-top-actions">
+            <nav class="hero-nav" aria-label="Hero primary navigation">
+              <a class="is-active" href="#ecosystem-carousel">Updates</a>
+              <a href="/white-paper.html">White Paper</a>
+              <a href="/faq.html">FAQ</a>
+            </nav>
+
+            <div class="hero-icon-actions">
+              <button
+                id="hero-search-btn"
+                class="hero-icon-btn"
+                type="button"
+                aria-label="Search ecosystem"
+                aria-haspopup="dialog"
+                aria-controls="hero-search-modal"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <circle cx="11" cy="11" r="6.8"></circle>
+                  <path d="m19.5 19.5-3.4-3.4"></path>
+                </svg>
+              </button>
+              <button
+                id="hero-menu-btn"
+                class="hero-icon-btn"
+                type="button"
+                aria-label="Open ecosystem menu"
+                aria-expanded="false"
+                aria-controls="hero-menu-drawer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M4 7h16M4 12h16M4 17h16"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-center">
+          <div class="hero-copy">
+            <div class="reveal-mask">
+              <div class="hero-kicker-row reveal-line" data-reveal-line="0">
+                <span>ZXAION VERSE</span>
+                <span class="hero-kicker-line" aria-hidden="true"></span>
+              </div>
+            </div>
+            <h1 id="hero-headline">
+              <span class="reveal-mask"><span class="reveal-line" data-reveal-line="1">Build. Create.</span></span>
+              <span class="reveal-mask"><span class="reveal-line" data-reveal-line="2"><em>Connect.</em></span></span>
+            </h1>
+            <p id="hero-subheadline" class="hero-lead">
+              <span class="reveal-mask"><span class="reveal-line" data-reveal-line="3">A unified ecosystem of creativity,</span></span>
+              <span class="reveal-mask"><span class="reveal-line" data-reveal-line="4">technology, and infinite possibilities.</span></span>
+            </p>
+            <div class="hero-actions">
+              <div class="reveal-mask reveal-mask--cta">
+                <div class="reveal-line" data-reveal-line="5">
+                  <a class="hero-btn-explore" href="#ecosystem-carousel">
+                    <span>Explore Ecosystem</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom-bar">
+          <a class="hero-scroll-indicator" href="#ecosystem-carousel">
+            <span class="scroll-pill-icon" aria-hidden="true">
+              <svg viewBox="0 0 18 28" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="1" y="1" width="16" height="26" rx="8"></rect>
+                <circle cx="9" cy="8" r="1.6" fill="currentColor"></circle>
+              </svg>
+            </span>
+            <span>SCROLL TO DISCOVER</span>
+          </a>
+
+          <div class="hero-slide-controls">
+            <span id="hero-slide-counter" class="hero-slide-counter"><b>01</b> / 03</span>
+            <button id="hero-prev-slide" class="hero-circle-arrow" type="button" aria-label="Previous hero statement">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+            </button>
+            <button id="hero-next-slide" class="hero-circle-arrow" type="button" aria-label="Next hero statement">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+            </button>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         BAND 5: MANIFESTO HORIZON BANNER
+         LAYER 2: FANTASY CITADEL VISTA & 3D HORIZONTAL CAROUSEL
          ==================================================================== -->
-    <section id="manifesto" class="obs-section obs-manifesto-band">
-      <div class="obs-manifesto-ribbons" aria-hidden="true">
-        <svg viewBox="0 0 1440 280" preserveAspectRatio="none" fill="none">
-          <path d="M-60 40C320 98 1120 98 1500 22" stroke="rgba(168,85,247,0.48)" stroke-width="18"/>
-          <path d="M-60 42C320 100 1120 100 1500 24" stroke="rgba(243,232,255,0.35)" stroke-width="1.5"/>
-          <path d="M-60 245C360 175 1080 175 1500 250" stroke="rgba(168,85,247,0.52)" stroke-width="24"/>
-          <path d="M-60 242C360 172 1080 172 1500 248" stroke="rgba(243,232,255,0.4)" stroke-width="1.6"/>
-        </svg>
+    <section id="ecosystem-carousel" class="carousel-layer wipe-section" data-wipe-index="1" aria-label="ZXAION VERSE Community and Ecosystem Dock">
+      <div class="layer2-backdrop" aria-hidden="true">
+        <img src="/assets/aistudio/PSX_20261206_182300_b3647476.jpg" alt="Fantasy crystal citadel above luminous violet clouds">
+        <div class="layer2-scrim"></div>
       </div>
-      <div class="obs-container obs-manifesto-inner js-reveal">
-        <span class="obs-kicker obs-kicker--center">MANIFESTO</span>
-        <h2>Build. &nbsp;Create. &nbsp;Connect.</h2>
-        <p>More than a brand — it's a movement to build a greater digital universe.</p>
+
+      <div class="layer2-stage wipe-content">
+        <div class="layer2-community-intro" data-word-fade>
+          <span class="layer2-community-tag">ZXAION VERSE · CREATIVE COMMUNITY</span>
+          <h2>Ruang Kolaborasi <em>Kreator</em> Lintas Disiplin</h2>
+          <p>Komunitas terbuka bagi desainer visual, musisi AI, penulis digital, dan pengembang untuk berbagi karya, berdiskusi, serta menumbuhkan ekosistem ZXAION bersama.</p>
+        </div>
+
+        <div class="carousel-shell" id="carousel-3d-shell">
+          <svg class="carousel-ribbon carousel-ribbon--left" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+            <path d="M150 28C96 14 26 42 22 82C18 122 86 146 150 132" stroke="rgba(168,85,247,0.58)" stroke-width="14" stroke-linecap="round"/>
+            <path d="M150 32C98 18 34 44 30 82C26 118 90 142 150 128" stroke="rgba(255,255,255,0.75)" stroke-width="2"/>
+          </svg>
+          <svg class="carousel-ribbon carousel-ribbon--right" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+            <path d="M10 28C64 14 134 42 138 82C142 122 74 146 10 132" stroke="rgba(168,85,247,0.58)" stroke-width="14" stroke-linecap="round"/>
+            <path d="M10 32C62 18 126 44 130 82C134 118 70 142 10 128" stroke="rgba(255,255,255,0.75)" stroke-width="2"/>
+          </svg>
+
+          <svg class="carousel-diamond carousel-diamond--top" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="dock-gem-top" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f3e8ff"/>
+                <stop offset="50%" stop-color="#8b5cf6"/>
+                <stop offset="100%" stop-color="#4c1d95"/>
+              </linearGradient>
+            </defs>
+            <polygon points="12,1 23,12 12,23 1,12" fill="url(#dock-gem-top)" stroke="#ffffff" stroke-width="1.2"/>
+          </svg>
+          <svg class="carousel-diamond carousel-diamond--bottom" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <polygon points="12,1 23,12 12,23 1,12" fill="url(#dock-gem-top)" stroke="#ffffff" stroke-width="1.2"/>
+          </svg>
+
+          <div class="carousel-glass-dock">
+            <button id="carousel-prev" class="carousel-nav-btn" type="button" aria-label="Scroll ecosystem left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg>
+            </button>
+
+            <div id="carousel-viewport" class="carousel-viewport" tabindex="0" aria-label="Geser horizontal kanal ekosistem">
+              <div id="carousel-track" class="carousel-track">
+                <div class="carousel-group">
+                  <a class="carousel-item is-active" href="#zx-gallery">
+                    <span class="carousel-item-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H4Zm11.5 3.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM4.5 16.5l4.2-5 3.3 3.8 2.4-2.8 5.1 4H4.5Z"/></svg>
+                    </span>
+                    <span class="carousel-item-label">ZX Gallery</span>
+                  </a>
+                  <a class="carousel-item" href="#zxstore">
+                    <span class="carousel-item-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 7V6a3.5 3.5 0 1 1 7 0v1H19a1.5 1.5 0 0 1 1.49 1.65l-1.1 10A2 2 0 0 1 17.4 20.5H6.6a2 2 0 0 1-1.99-1.85l-1.1-10A1.5 1.5 0 0 1 5 7h3.5Zm2 0h3V6a1.5 1.5 0 0 0-3 0v1Z"/></svg>
+                    </span>
+                    <span class="carousel-item-label">ZXStore</span>
+                  </a>
+                  <a class="carousel-item" href="#zaudio">
+                    <span class="carousel-item-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>
+                    </span>
+                    <span class="carousel-item-label">ZAUDIO</span>
+                  </a>
+                  <a class="carousel-item" href="#zai">
+                    <span class="carousel-item-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(90 12 12)"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/></svg>
+                    </span>
+                    <span class="carousel-item-label">ZXAION AI</span>
+                  </a>
+                  <a class="carousel-item" href="#zebooks">
+                    <span class="carousel-item-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H11v15.2a13.4 13.4 0 0 0-6.5-1.2H4a1 1 0 0 1-1-1V5.5Zm10 13.7V4h6.5A1.5 1.5 0 0 1 21 5.5V17a1 1 0 0 1-1 1h-.5c-2.2 0-4.4.4-6.5 1.2Z"/></svg>
+                    </span>
+                    <span class="carousel-item-label">ZE-books</span>
+                  </a>
+                  <a class="carousel-item" href="#zfootage">
+                    <span class="carousel-item-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5.2v13.6a1 1 0 0 0 1.52.85l10.8-6.8a1 1 0 0 0 0-1.7L8.52 4.35A1 1 0 0 0 7 5.2Z"/></svg>
+                    </span>
+                    <span class="carousel-item-label">ZFootage</span>
+                  </a>
+                  <a class="carousel-item" href="#zxaion-apps">
+                    <span class="carousel-item-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg>
+                    </span>
+                    <span class="carousel-item-label">ZxaionApplications</span>
+                  </a>
+                  <a class="carousel-item" href="#community">
+                    <span class="carousel-item-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-6 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm12 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm-6 1c-2.9 0-5 1.6-5 3.8V19h10v-2.2c0-2.2-2.1-3.8-5-3.8Zm-6.8 1.1c-2 0-3.2 1.1-3.2 2.7V19h4v-2.3c0-1 .3-1.9.9-2.6-.5 0-1.1 0-1.7 0Zm13.6 0c-.6 0-1.2 0-1.7 0 .6.7.9 1.6.9 2.6V19h4v-2.2c0-1.6-1.2-2.7-3.2-2.7Z"/></svg>
+                    </span>
+                    <span class="carousel-item-label">Community</span>
+                  </a>
+                  <a class="carousel-item" href="#creator-culture">
+                    <span class="carousel-item-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5 14.8 9.2 21.5 12l-6.7 2.8L12 21.5l-2.8-6.7L2.5 12l6.7-2.8L12 2.5Zm0 7.2a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6Z"/></svg>
+                    </span>
+                    <span class="carousel-item-label">Creator Culture</span>
+                  </a>
+                </div>
+
+                <div class="carousel-group" aria-hidden="true">
+                  <a class="carousel-item" href="#zx-gallery" tabindex="-1">
+                    <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H4Zm11.5 3.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM4.5 16.5l4.2-5 3.3 3.8 2.4-2.8 5.1 4H4.5Z"/></svg></span>
+                    <span class="carousel-item-label">ZX Gallery</span>
+                  </a>
+                  <a class="carousel-item" href="#zxstore" tabindex="-1">
+                    <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 7V6a3.5 3.5 0 1 1 7 0v1H19a1.5 1.5 0 0 1 1.49 1.65l-1.1 10A2 2 0 0 1 17.4 20.5H6.6a2 2 0 0 1-1.99-1.85l-1.1-10A1.5 1.5 0 0 1 5 7h3.5Zm2 0h3V6a1.5 1.5 0 0 0-3 0v1Z"/></svg></span>
+                    <span class="carousel-item-label">ZXStore</span>
+                  </a>
+                  <a class="carousel-item" href="#zaudio" tabindex="-1">
+                    <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg></span>
+                    <span class="carousel-item-label">ZAUDIO</span>
+                  </a>
+                  <a class="carousel-item" href="#zai" tabindex="-1">
+                    <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(90 12 12)"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/></svg></span>
+                    <span class="carousel-item-label">ZXAION AI</span>
+                  </a>
+                  <a class="carousel-item" href="#zebooks" tabindex="-1">
+                    <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H11v15.2a13.4 13.4 0 0 0-6.5-1.2H4a1 1 0 0 1-1-1V5.5Zm10 13.7V4h6.5A1.5 1.5 0 0 1 21 5.5V17a1 1 0 0 1-1 1h-.5c-2.2 0-4.4.4-6.5 1.2Z"/></svg></span>
+                    <span class="carousel-item-label">ZE-books</span>
+                  </a>
+                  <a class="carousel-item" href="#zfootage" tabindex="-1">
+                    <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5.2v13.6a1 1 0 0 0 1.52.85l10.8-6.8a1 1 0 0 0 0-1.7L8.52 4.35A1 1 0 0 0 7 5.2Z"/></svg></span>
+                    <span class="carousel-item-label">ZFootage</span>
+                  </a>
+                  <a class="carousel-item" href="#zxaion-apps" tabindex="-1">
+                    <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg></span>
+                    <span class="carousel-item-label">ZxaionApplications</span>
+                  </a>
+                  <a class="carousel-item" href="#community" tabindex="-1">
+                    <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-6 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm12 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm-6 1c-2.9 0-5 1.6-5 3.8V19h10v-2.2c0-2.2-2.1-3.8-5-3.8Zm-6.8 1.1c-2 0-3.2 1.1-3.2 2.7V19h4v-2.3c0-1 .3-1.9.9-2.6-.5 0-1.1 0-1.7 0Zm13.6 0c-.6 0-1.2 0-1.7 0 .6.7.9 1.6.9 2.6V19h4v-2.2c0-1.6-1.2-2.7-3.2-2.7Z"/></svg></span>
+                    <span class="carousel-item-label">Community</span>
+                  </a>
+                  <a class="carousel-item" href="#creator-culture" tabindex="-1">
+                    <span class="carousel-item-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5 14.8 9.2 21.5 12l-6.7 2.8L12 21.5l-2.8-6.7L2.5 12l6.7-2.8L12 2.5Zm0 7.2a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6Z"/></svg></span>
+                    <span class="carousel-item-label">Creator Culture</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <button id="carousel-next" class="carousel-nav-btn" type="button" aria-label="Scroll ecosystem right">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="layer2-highlights" data-word-fade>
+          <article class="layer2-card">
+            <span class="layer2-card-num">01 · SHOWCASE &amp; ARTWORK</span>
+            <h3>Karya Visual Terkurasi</h3>
+            <p>Jelajahi galeri ilustrasi, konsep dunia fantasi, hingga aset sinematik dari komunitas kreator ZXAION VERSE.</p>
+            <a class="layer2-card-link" href="#zx-gallery">Jelajahi ZX Gallery →</a>
+          </article>
+
+          <article class="layer2-card">
+            <span class="layer2-card-num">02 · AUDIO &amp; NEURAL AI</span>
+            <h3>Musik &amp; Riset Cerdas</h3>
+            <p>Dengarkan eksperimen audio AI di ZAUDIO dan pantau modul kecerdasan kreatif ZXAION AI secara terpadu.</p>
+            <a class="layer2-card-link" href="#zaudio">Dengarkan ZAUDIO →</a>
+          </article>
+
+          <article class="layer2-card layer2-card--cta">
+            <span class="layer2-card-num">03 · FORUM DISKUSI RESMI</span>
+            <h3>Terhubung di Discord</h3>
+            <p>Ikuti sesi umpan balik karya, pengumuman rilis ekosistem, dan kolaborasi langsung bersama anggota lain.</p>
+            <a class="layer2-card-link" data-link-key="discord" href="https://discord.gg/kjSmf6T2U">Gabung Komunitas →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LAYER 3 (UNIFIED HUB): ZX GALLERY, ZAUDIO, ZXAION APP, ZSTORE, ZE-BOOK, ZFOOTAGE & Z-AI
+         ==================================================================== -->
+    <section id="ecosystem-hub" class="ecosystem-showcase-layer wipe-section" data-wipe-index="2" aria-label="ZXAION VERSE Ecosystem Showcase">
+      <div class="eco-hub-backdrop" aria-hidden="true">
+        <img src="/assets/aistudio/1796557471345_35eef149.jpg" alt="">
+        <div class="eco-hub-scrim"></div>
+      </div>
+
+      <div class="eco-hub-container wipe-content">
+        <!-- BAND 1: ZX GALLERY SPOTLIGHT & FOLLOW ZXAION BAR -->
+        <div id="zx-gallery" class="eco-gallery-showcase js-reveal">
+          <div class="eco-gallery-bg" aria-hidden="true">
+            <img src="/assets/aistudio/ff7b0a80-f0e9-47ed-a2d4-dcdf55945f42.png_7ef8457e_4b49a61b.jpg" alt="" loading="lazy">
+            <div class="eco-gallery-scrim"></div>
+          </div>
+
+          <div class="eco-gallery-inner">
+            <div class="eco-gallery-top">
+              <div class="eco-gallery-copy">
+                <div class="eco-gallery-kicker-row">
+                  <span class="eco-gallery-kicker">ZX GALLERY</span>
+                  <span class="eco-gallery-kicker-line" aria-hidden="true"></span>
+                </div>
+                <h2>Explore Our<br><em>Latest</em> Works</h2>
+                <p>Discover stunning creations from the ZXAION community and beyond.</p>
+                <a class="eco-gallery-cta" data-link-key="zxGalleryWeb" href="https://zxaionverse.site">
+                  <span>View Gallery</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+                </a>
+              </div>
+
+              <div class="eco-gallery-stage-wrap">
+                <div class="eco-gallery-carousel" id="zx-gallery-stage">
+                  <article class="eco-spotlight-card eco-spotlight-card--side eco-spotlight-card--left" data-gallery-slot="prev" role="button" tabindex="0" aria-label="Previous featured artwork">
+                    <img src="/assets/aistudio/file_0000000040848207b2d3e714f9845c24_b745f253.png" alt="Aether Ring Citadel">
+                  </article>
+
+                  <article class="eco-spotlight-card eco-spotlight-card--featured" data-gallery-slot="featured">
+                    <img src="/assets/aistudio/1681d085-2021-49b5-a010-c1ea1178d394_f4a36cab.png" alt="ZXAION Fantasy World">
+                    <span class="eco-featured-badge">
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9L12 2.5Z"/></svg>
+                      <span>Featured</span>
+                    </span>
+                    <div class="eco-featured-overlay">
+                      <div class="eco-featured-meta">
+                        <h3 id="gallery-featured-title">ZXAION Fantasy World</h3>
+                        <p id="gallery-featured-meta">Concept Art · 4K</p>
+                      </div>
+                      <a class="eco-featured-open" data-link-key="zxGalleryWeb" href="https://zxaionverse.site" aria-label="Open artwork in ZX Gallery">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                      </a>
+                    </div>
+                  </article>
+
+                  <article class="eco-spotlight-card eco-spotlight-card--side eco-spotlight-card--right" data-gallery-slot="next" role="button" tabindex="0" aria-label="Next featured artwork">
+                    <img src="/assets/aistudio/1796557471345_35eef149.jpg" alt="Obsidian Violet Waves">
+                  </article>
+
+                  <button id="gallery-slide-prev" class="eco-spotlight-arrow eco-spotlight-arrow--prev" type="button" aria-label="Previous gallery artwork">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+                  </button>
+                  <button id="gallery-slide-next" class="eco-spotlight-arrow eco-spotlight-arrow--next" type="button" aria-label="Next gallery artwork">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+                  </button>
+                </div>
+
+                <div class="eco-gallery-dots" id="gallery-dots" role="tablist" aria-label="Gallery showcase slides">
+                  <button class="eco-dot is-active" type="button" data-gallery-dot="0" aria-label="Artwork 1" aria-selected="true"></button>
+                  <button class="eco-dot" type="button" data-gallery-dot="1" aria-label="Artwork 2" aria-selected="false"></button>
+                  <button class="eco-dot" type="button" data-gallery-dot="2" aria-label="Artwork 3" aria-selected="false"></button>
+                  <button class="eco-dot" type="button" data-gallery-dot="3" aria-label="Artwork 4" aria-selected="false"></button>
+                  <button class="eco-dot" type="button" data-gallery-dot="4" aria-label="Artwork 5" aria-selected="false"></button>
+                  <button class="eco-dot" type="button" data-gallery-dot="5" aria-label="Artwork 6" aria-selected="false"></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="eco-follow-bar" aria-label="Follow ZXAION social channels">
+              <div class="eco-follow-copy">
+                <strong>Follow ZXAION</strong>
+                <span>Stay connected for the latest updates and exclusive content.</span>
+              </div>
+              <div class="eco-follow-divider" aria-hidden="true"></div>
+              <div class="eco-follow-links">
+                <a class="eco-follow-item" data-link-key="tiktok" href="https://www.tiktok.com/@zxaionofficial?_r=1&_t=ZS-9Bymc9J5AEK">
+                  <span class="eco-follow-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.7a8.18 8.18 0 0 0 4.76 1.52V6.78a4.83 4.83 0 0 1-1-.09Z"/></svg>
+                  </span>
+                  <span class="eco-follow-label">TikTok</span>
+                </a>
+                <a class="eco-follow-item" data-link-key="pinterest" href="https://pin.it/2i31HFNb1">
+                  <span class="eco-follow-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.64 19.31c-.05-.83-.1-2.1.02-3 .11-.82.7-5.2.7-5.2s-.18-.36-.18-.89c0-.83.48-1.45 1.08-1.45.51 0 .76.38.76.84 0 .51-.33 1.28-.5 1.99-.14.6.3 1.09.89 1.09 1.07 0 1.89-1.13 1.89-2.76 0-1.44-1.04-2.45-2.52-2.45-1.72 0-2.73 1.29-2.73 2.62 0 .52.2 1.08.45 1.38.05.06.06.11.04.17-.05.19-.15.6-.17.68-.03.11-.09.14-.21.08-.78-.36-1.27-1.5-1.27-2.41 0-1.96 1.43-3.77 4.11-3.77 2.16 0 3.84 1.54 3.84 3.6 0 2.15-1.35 3.88-3.23 3.88-.63 0-1.22-.33-1.43-.71l-.39 1.48c-.14.54-.52 1.22-.77 1.63A10 10 0 1 0 12 2Z"/></svg>
+                  </span>
+                  <span class="eco-follow-label">Pinterest</span>
+                </a>
+                <a class="eco-follow-item" data-link-key="deviantart" href="https://www.deviantart.com">
+                  <span class="eco-follow-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.18 2h-4.08l-.41.41-1.93 3.68-.61.41H5.82v5.6h3.4l.3.37-3.7 7.12V22h4.08l.41-.41 1.93-3.68.61-.41h5.33v-5.6h-3.4l-.3-.37 3.7-7.12V2Z"/></svg>
+                  </span>
+                  <span class="eco-follow-label">DeviantArt</span>
+                </a>
+                <a class="eco-follow-item" data-link-key="pixabay" href="https://pixabay.com">
+                  <span class="eco-follow-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 4A2.5 2.5 0 0 0 4 6.5v13h3.2v-4.2h4.6a5.4 5.4 0 0 0 0-10.8H6.5Zm.7 3.1h4.4a2.3 2.3 0 0 1 0 4.6H7.2V7.1Z"/></svg>
+                  </span>
+                  <span class="eco-follow-label">Pixabay</span>
+                </a>
+                <a class="eco-follow-item" data-link-key="instagram" href="https://www.instagram.com/zxaion_official?lqvp=MWx3Mjd2a2ZucmM0OA==">
+                  <span class="eco-follow-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                  </span>
+                  <span class="eco-follow-label">Instagram</span>
+                </a>
+                <a class="eco-follow-item" data-link-key="facebook" href="https://www.facebook.com/share/1541fyz94Xi/">
+                  <span class="eco-follow-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12A22.7 22.7 0 0 0 14.31 4c-2.46 0-4.14 1.5-4.14 4.25v2.35H7.4v3.2h2.77V22h3.33Z"/></svg>
+                  </span>
+                  <span class="eco-follow-label">Facebook</span>
+                </a>
+                <a class="eco-follow-item" data-link-key="zxGalleryWeb" href="https://zxaionverse.site">
+                  <span class="eco-follow-tile eco-follow-tile--brand" aria-hidden="true">
+                    <img src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png" alt="">
+                  </span>
+                  <span class="eco-follow-label">ZXAION Web</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BAND 2: DUAL CARDS (ZAUDIO + ZXAION APP) -->
+        <div class="eco-dual-grid">
+          <article id="zaudio" class="eco-glass-card eco-dual-card js-reveal">
+            <div class="eco-zaudio-visual" aria-hidden="true">
+              <svg class="eco-headphone-svg" viewBox="0 0 240 240" fill="none">
+                <defs>
+                  <radialGradient id="hp-glow" cx="52%" cy="54%" r="48%">
+                    <stop offset="0%" stop-color="#a855f7" stop-opacity="0.65"/>
+                    <stop offset="100%" stop-color="#090714" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="hp-band" x1="40" y1="30" x2="200" y2="170" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#e2e8f0"/>
+                    <stop offset="45%" stop-color="#312e81"/>
+                    <stop offset="100%" stop-color="#a855f7"/>
+                  </linearGradient>
+                  <linearGradient id="hp-cup" x1="70" y1="90" x2="180" y2="210" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#2e1065"/>
+                    <stop offset="55%" stop-color="#0b0816"/>
+                    <stop offset="100%" stop-color="#7c3aed"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="122" cy="126" r="102" fill="url(#hp-glow)"/>
+                <path d="M46 130C46 68 88 28 140 28C184 28 212 62 212 114" stroke="url(#hp-band)" stroke-width="18" stroke-linecap="round"/>
+                <path d="M54 128C54 76 90 40 138 40C176 40 202 68 202 110" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round"/>
+                <ellipse cx="188" cy="144" rx="28" ry="42" transform="rotate(-12 188 144)" fill="#130c29" stroke="#7c3aed" stroke-width="2"/>
+                <ellipse cx="94" cy="152" rx="44" ry="56" transform="rotate(-14 94 152)" fill="url(#hp-cup)" stroke="rgba(216,180,254,0.65)" stroke-width="2.2"/>
+                <ellipse cx="86" cy="154" rx="28" ry="38" transform="rotate(-14 86 154)" fill="#070510" stroke="#a855f7" stroke-width="2"/>
+                <ellipse cx="84" cy="154" rx="18" ry="25" transform="rotate(-14 84 154)" fill="rgba(139,92,246,0.22)" stroke="rgba(233,213,255,0.4)" stroke-width="1"/>
+              </svg>
+            </div>
+
+            <div class="eco-zaudio-content">
+              <span class="eco-kicker">ZAUDIO</span>
+              <h3>Listen to<br>ZXAION Music</h3>
+              <p>AI-generated music, crafted by ZXAION.</p>
+
+              <div id="zaudio-deck" class="eco-audio-deck">
+                <button id="zaudio-toggle" class="eco-play-circle" type="button" aria-label="Play ZAUDIO AI Synth Preview">
+                  <svg class="eco-icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+                  <svg class="eco-icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7V5Zm6.5 0H17v14h-3.5V5Z"/></svg>
+                  <span id="zaudio-play-label" class="sr-only">Play Preview</span>
+                </button>
+
+                <div class="eco-waveform" role="group" aria-label="Audio track selector">
+                  <button class="eco-wave-bar is-active" type="button" data-track-idx="0" aria-label="Track 1 Horizon Resonance"></button>
+                  <button class="eco-wave-bar" type="button" data-track-idx="1" aria-label="Track 2 Violet Drift Sequence"></button>
+                  <button class="eco-wave-bar" type="button" data-track-idx="2" aria-label="Track 3 Kinetic Verse Pulse"></button>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                  <span class="eco-wave-bar" aria-hidden="true"></span>
+                </div>
+              </div>
+              <p id="zaudio-now-title" class="eco-track-caption">Horizon Resonance (AI Synth Preview)</p>
+
+              <a class="eco-pill-btn eco-pill-btn--outline" data-link-key="zaudioWeb" href="https://zxaudio.pages.dev">
+                <span>Listen Now</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article id="zxaion-apps" class="eco-glass-card eco-dual-card js-reveal">
+            <div class="eco-app-content">
+              <span class="eco-kicker">ZXAION APP</span>
+              <h3>Take ZXAION<br>Anywhere</h3>
+              <p>Experience the next level with our mobile app.</p>
+              <a class="eco-pill-btn eco-pill-btn--violet" data-link-key="zxaionAppDownload" href="https://zxaionverse.site/#apps">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+                <span>Download App</span>
+              </a>
+            </div>
+
+            <div class="eco-phones-stage" aria-hidden="true">
+              <div class="eco-phone eco-phone--back">
+                <div class="eco-phone-screen">
+                  <div class="eco-phone-wave"></div>
+                  <img src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png" alt="">
+                  <span>ZXAION</span>
+                </div>
+              </div>
+              <div class="eco-phone eco-phone--front">
+                <div class="eco-phone-notch"></div>
+                <div class="eco-phone-screen">
+                  <div class="eco-phone-wave"></div>
+                  <img src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png" alt="">
+                  <strong>ZXAION</strong>
+                  <small>VERSE</small>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- BAND 3: 4-COLUMN COMPACT ECOSYSTEM GRID -->
+        <div class="eco-quad-grid">
+          <article id="zxstore" class="eco-glass-card eco-mini-card js-reveal">
+            <div class="eco-mini-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="9" cy="19" r="1.4" fill="currentColor"/><circle cx="17" cy="19" r="1.4" fill="currentColor"/><path d="M3 4h2.5l2.1 10.5h10.2l2.1-7.5H6.2"/></svg>
+            </div>
+            <h3>ZSTORE</h3>
+            <p>Official Store &amp; News</p>
+            <a class="eco-text-link" data-link-key="zxstoreWeb" href="https://zxaionverse.site/#zxstore">Shop Now →</a>
+          </article>
+
+          <article id="zebooks" class="eco-glass-card eco-mini-card js-reveal">
+            <div class="eco-mini-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H11v15.2a13.4 13.4 0 0 0-6.5-1.2H4a1 1 0 0 1-1-1V5.5Zm10 13.7V4h6.5A1.5 1.5 0 0 1 21 5.5V17a1 1 0 0 1-1 1h-.5c-2.2 0-4.4.4-6.5 1.2Z"/></svg>
+            </div>
+            <h3>ZE-BOOK</h3>
+            <p>Read. Learn. Grow.</p>
+            <a class="eco-text-link" data-link-key="zebooksWeb" href="https://zxaionverse.site/#zebooks">Explore →</a>
+          </article>
+
+          <article id="zfootage" class="eco-glass-card eco-mini-card js-reveal">
+            <div class="eco-mini-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M3 8l18-3.5M7.5 7.1l2-3M13.5 6l2-3"/></svg>
+            </div>
+            <h3>ZFOOTAGE</h3>
+            <p>Premium Visuals</p>
+            <a class="eco-text-link" data-link-key="zfootageWeb" href="https://zxaionverse.site/#zfootage">Browse →</a>
+          </article>
+
+          <article id="zai" class="eco-glass-card eco-mini-card js-reveal">
+            <div id="zai-3d-stage" class="eco-zai-stage" aria-hidden="true">
+              <div id="zai-3d-mount" class="webgl-mount"></div>
+              <svg class="eco-mini-cube-fallback" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2.5 20.5 7.2v9.6L12 21.5 3.5 16.8V7.2L12 2.5Z"/>
+                <path d="M12 2.5v19M3.5 7.2 12 12l8.5-4.8"/>
+              </svg>
+            </div>
+            <h3>Z-AI</h3>
+            <p>Smarter. Together.</p>
+            <a class="eco-text-link" data-link-key="zxaionAiWeb" href="https://zxaionverse.site/#zai">Try Now →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LAYER 4: COMMUNITY CHAT
+         ==================================================================== -->
+    <section id="community" class="topic-layer topic-layer--dark wipe-section" data-wipe-index="3">
+      <div class="layer-shell wipe-content">
+        <div class="layer-top-bar">
+          <span>04 / COMMUNITY HUB</span>
+          <span>COMMUNITY</span>
+        </div>
+
+        <div class="layer-split layer-split--reverse">
+          <div class="showcase-panel js-reveal">
+            <div class="community-card">
+              <div class="community-channel">
+                <strong>#announcements</strong>
+                <span>OFFICIAL UPDATES</span>
+              </div>
+              <div class="community-channel">
+                <strong>#creator-showcase</strong>
+                <span>GALLERY &amp; AUDIO</span>
+              </div>
+              <div class="community-channel">
+                <strong>#zxaion-ai-lab</strong>
+                <span>WORKFLOW DISCUSSION</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="layer-copy js-reveal">
+            <h2>Join Our<br><em>Community.</em></h2>
+            <p>Terhubung dengan sesama anggota ZXAION VERSE di Discord resmi untuk bertukar gagasan, berbagi proses kreatif, dan mendapatkan kabar terbaru secara langsung.</p>
+            <ul class="layer-points">
+              <li><span>01</span><div>Kanal diskusi terstruktur berdasarkan minat visual, musik, dan teknologi.</div></li>
+              <li><span>02</span><div>Ruang aman dan kolaboratif bagi kreator lintas negara.</div></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="layer-links-bar">
+          <span class="layer-links-label">Community Server</span>
+          <div class="logo-link-grid">
+            <a class="logo-link-btn logo-link-btn--brand" data-link-key="discord" href="https://discord.gg/kjSmf6T2U"><span>Join Discord Server →</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LAYER 5: CREATOR CULTURE
+         ==================================================================== -->
+    <section id="creator-culture" class="topic-layer topic-layer--light wipe-section" data-wipe-index="4">
+      <div class="layer-shell wipe-content">
+        <div class="layer-top-bar">
+          <span>05 / ECOSYSTEM ETHOS</span>
+          <span>CREATOR CULTURE</span>
+        </div>
+
+        <div class="layer-split">
+          <div class="layer-copy js-reveal">
+            <h2>For Creators,<br>By <em>Creators.</em></h2>
+            <p>Budaya berkarya yang menjunjung kejelasan, kualitas artistik, serta saling dukung antar pencipta di dalam dunia digital yang terus bertumbuh.</p>
+            <ul class="layer-points">
+              <li><span>01</span><div>Menghargai orisinalitas karya dan dokumentasi proses produksi.</div></li>
+              <li><span>02</span><div>Membuka kesempatan kolaborasi lintas disiplin di setiap rilis ZXAION.</div></li>
+            </ul>
+          </div>
+
+          <div class="showcase-panel js-reveal">
+            <div class="culture-emblem-card">
+              <img src="/assets/aistudio/1681d085-2021-49b5-a010-c1ea1178d394_f4a36cab.png" alt="ZXAION Creator Culture Visual">
+              <div class="culture-pillars">
+                <div>
+                  <strong>Clarity First</strong>
+                  <p>Setiap proyek dan rilis disajikan dengan konteks yang jujur dan mudah dipahami.</p>
+                </div>
+                <div>
+                  <strong>Shared Craft</strong>
+                  <p>Belajar bersama melalui kritik konstruktif dan showcase terbuka.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="layer-links-bar">
+          <span class="layer-links-label">Learn About ZXAION</span>
+          <div class="logo-link-grid">
+            <a class="logo-link-btn logo-link-btn--brand" href="/about.html"><span>About ZXAION NEWS →</span></a>
+            <a class="logo-link-btn" href="/faq.html"><span>FAQ</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LAYER 6: MANIFESTO
+         ==================================================================== -->
+    <section id="manifesto" class="manifesto-layer wipe-section" data-wipe-index="5">
+      <div class="manifesto-glow" aria-hidden="true"></div>
+      <div class="manifesto-inner wipe-content js-reveal">
+        <p class="eyebrow">06 / MANIFESTO</p>
+        <h2>Build. Create. <em>Connect.</em></h2>
+        <p>More than a brand — it's a movement to build a greater digital universe where imagination, sound, and technology grow side by side.</p>
+        <a class="btn-primary" href="#newsletter">Join the Newsletter →</a>
       </div>
     </section>
   </main>
 
-  <div id="closing-layer">
-    <!-- ====================================================================
-         BAND 6: NEWSLETTER PILL BAR
-         ==================================================================== -->
-    <section id="newsletter" class="obs-section obs-newsletter-band">
-      <div class="obs-container">
-        <div class="obs-newsletter-capsule js-reveal">
-          <div class="obs-newsletter-left">
-            <div class="obs-envelope-icon" aria-hidden="true">
-              <svg viewBox="0 0 36 28" fill="none" stroke="currentColor" stroke-width="1.7">
-                <rect x="1.5" y="1.5" width="33" height="25" rx="4"/>
-                <path d="M2.5 3 18 15.5 33.5 3"/>
-              </svg>
-            </div>
-            <div>
-              <span class="obs-kicker">NEWSLETTER</span>
-              <h2>Keep up with what's next.</h2>
-            </div>
-          </div>
+  <!-- ======================================================================
+       CLOSING LAYER (15: NEWSLETTER + 16: SITE FOOTER)
+       ====================================================================== -->
+  <div id="closing-layer" class="wipe-last-section">
+    <section id="newsletter" class="newsletter-layer">
+      <div class="newsletter-grid js-reveal">
+        <div>
+          <p class="eyebrow">15 / NEWSLETTER</p>
+          <h2>Keep up with <em>what's next.</em></h2>
+        </div>
 
-          <div class="obs-newsletter-right">
-            <form id="newsletter-form" class="obs-newsletter-form" novalidate>
-              <label for="newsletter-email" class="sr-only">Email address</label>
-              <input
-                id="newsletter-email"
-                class="obs-newsletter-input"
-                type="email"
-                placeholder="Enter your email address"
-                autocomplete="email"
-                required
-              >
-              <button class="obs-pill-btn obs-pill-btn--violet" type="submit">Subscribe</button>
-            </form>
-            <p id="newsletter-status" class="obs-newsletter-status" aria-live="polite"></p>
-          </div>
-
-          <svg class="obs-newsletter-crystals" viewBox="0 0 180 110" fill="none" aria-hidden="true">
-            <defs>
-              <linearGradient id="nl-crys" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#e9d5ff"/>
-                <stop offset="48%" stop-color="#9333ea"/>
-                <stop offset="100%" stop-color="#2e1065"/>
-              </linearGradient>
-            </defs>
-            <g fill="url(#nl-crys)" stroke="rgba(233,213,255,0.5)" stroke-width="0.8">
-              <polygon points="48,110 74,40 100,110" opacity="0.72"/>
-              <polygon points="84,110 116,14 142,110"/>
-              <polygon points="122,110 156,36 178,110" opacity="0.85"/>
-              <polygon points="18,110 42,64 66,110" opacity="0.6"/>
-            </g>
-          </svg>
+        <div>
+          <p class="newsletter-desc">Daftarkan alamat email Anda untuk menerima ringkasan rilis resmi, catatan pengembangan, dan sorotan komunitas ZXAION VERSE.</p>
+          <form id="newsletter-form" class="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Alamat email</label>
+            <input
+              id="newsletter-email"
+              class="newsletter-input"
+              type="email"
+              placeholder="Enter your email address"
+              autocomplete="email"
+              required
+            >
+            <button class="btn-primary" type="submit">Subscribe</button>
+          </form>
+          <p id="newsletter-status" class="newsletter-status" aria-live="polite"></p>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         BAND 7: SITE FOOTER (YOUTUBE STRICTLY FOOTER-ONLY)
-         ====================================================================== -->
-    <footer id="site-footer" class="site-footer site-footer--obsidian">
-      <div class="obs-container">
-        <div class="obs-footer-top">
-          <div class="obs-footer-brand-nav">
-            <a class="obs-footer-logo" href="#hero" aria-label="ZXAION VERSE Home">
-              <img
-                src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png"
-                alt="ZXAION VERSE Logo"
-                width="64"
-                height="44"
-              >
-              <span><strong>ZXAION</strong><small>V E R S E</small></span>
-            </a>
+    <footer id="site-footer" class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#hero" aria-label="ZXAION VERSE Home">
+            <img class="brand-logo-img" src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png" alt="ZXAION Logo" width="30" height="30">
+            <span>ZXAION <b>VERSE</b></span>
+          </a>
+          <p class="footer-brand-desc">Official ecosystem journal &amp; interactive portal for ZXAION VERSE creative platforms.</p>
+        </div>
 
-            <span class="obs-footer-divider" aria-hidden="true"></span>
+        <div>
+          <p class="footer-col-title">Directory</p>
+          <nav class="footer-links" aria-label="Footer directory">
+            <a href="#ecosystem-carousel">Ecosystem Dock</a>
+            <a href="/about.html">About</a>
+            <a href="/faq.html">FAQ</a>
+            <a href="/white-paper.html">White Paper</a>
+          </nav>
+        </div>
 
-            <nav class="obs-footer-links" aria-label="Footer navigation">
-              <a href="#hero">Brand</a>
-              <a href="/about.html">About</a>
-              <a href="/faq.html">FAQ</a>
-              <a href="/white-paper.html">White Paper</a>
-            </nav>
-          </div>
-
-          <div class="obs-social-bar obs-social-bar--footer" aria-label="ZXAION social and official channels">
-            <a class="obs-social-icon" data-link-key="tiktok" href="https://www.tiktok.com/@zxaionofficial?_r=1&_t=ZS-9Bymc9J5AEK" aria-label="TikTok">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.7a8.18 8.18 0 0 0 4.76 1.52V6.78a4.83 4.83 0 0 1-1-.09Z"/></svg>
-            </a>
-            <a class="obs-social-icon" data-link-key="pinterest" href="https://pin.it/2i31HFNb1" aria-label="Pinterest">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.64 19.31c-.05-.83-.1-2.1.02-3 .11-.82.7-5.2.7-5.2s-.18-.36-.18-.89c0-.83.48-1.45 1.08-1.45.51 0 .76.38.76.84 0 .51-.33 1.28-.5 1.99-.14.6.3 1.09.89 1.09 1.07 0 1.89-1.13 1.89-2.76 0-1.44-1.04-2.45-2.52-2.45-1.72 0-2.73 1.29-2.73 2.62 0 .52.2 1.08.45 1.38.05.06.06.11.04.17-.05.19-.15.6-.17.68-.03.11-.09.14-.21.08-.78-.36-1.27-1.5-1.27-2.41 0-1.96 1.43-3.77 4.11-3.77 2.16 0 3.84 1.54 3.84 3.6 0 2.15-1.35 3.88-3.23 3.88-.63 0-1.22-.33-1.43-.71l-.39 1.48c-.14.54-.52 1.22-.77 1.63A10 10 0 1 0 12 2Z"/></svg>
-            </a>
-            <a class="obs-social-icon" data-link-key="deviantart" href="https://www.deviantart.com" aria-label="DeviantArt">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.18 2h-4.08l-.41.41-1.93 3.68-.61.41H5.82v5.6h3.4l.3.37-3.7 7.12V22h4.08l.41-.41 1.93-3.68.61-.41h5.33v-5.6h-3.4l-.3-.37 3.7-7.12V2Z"/></svg>
-            </a>
-            <a class="obs-social-icon" data-link-key="pixabay" href="https://pixabay.com" aria-label="Pixabay">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 4A2.5 2.5 0 0 0 4 6.5v13h3.2v-4.2h4.6a5.4 5.4 0 0 0 0-10.8H6.5Zm.7 3.1h4.4a2.3 2.3 0 0 1 0 4.6H7.2V7.1Z"/></svg>
-            </a>
-            <a class="obs-social-icon" data-link-key="instagram" href="https://www.instagram.com/zxaion_official?lqvp=MWx3Mjd2a2ZucmM0OA==" aria-label="Instagram">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-            </a>
-            <a class="obs-social-icon" data-link-key="facebook" href="https://www.facebook.com/share/1541fyz94Xi/" aria-label="Facebook">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12A22.7 22.7 0 0 0 14.31 4c-2.46 0-4.14 1.5-4.14 4.25v2.35H7.4v3.2h2.77V22h3.33Z"/></svg>
-            </a>
-            <a class="obs-social-icon" data-link-key="youtubeFooter" href="https://www.youtube.com/@Z.Vizuals" aria-label="YouTube @Z.Vizuals">
+        <div>
+          <p class="footer-col-title">Channels</p>
+          <div class="footer-links">
+            <a data-link-key="discord" href="https://discord.gg/kjSmf6T2U">Discord Community</a>
+            <a data-link-key="zxGalleryWeb" href="https://zxaionverse.site">ZXAION Official Web</a>
+            <a class="footer-youtube-link" data-link-key="youtubeFooter" href="https://www.youtube.com/@Z.Vizuals" aria-label="YouTube @Z.Vizuals">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.12C19.54 3.6 12 3.6 12 3.6s-7.54 0-9.4.48A3 3 0 0 0 .5 6.2C0 8.07 0 12 0 12s0 3.93.5 5.8a3 3 0 0 0 2.1 2.12c1.86.48 9.4.48 9.4.48s7.54 0 9.4-.48a3 3 0 0 0 2.1-2.12C24 15.93 24 12 24 12s0-3.93-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/></svg>
-            </a>
-            <a class="obs-social-icon obs-social-icon--zv" data-link-key="zxGalleryWeb" href="https://zxaionverse.site" aria-label="ZXAION Official Web">
-              <img src="/assets/aistudio/file_000000003f6482079d89e851c5e6aa37_7f236801.png" alt="ZXAION">
+              <span>YouTube @Z.Vizuals</span>
             </a>
           </div>
         </div>
+      </div>
 
-        <div class="obs-footer-bottom">
-          <span>© <span id="year">2026</span> ZXAION. All rights reserved.</span>
-        </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> ZXAION VERSE. All rights reserved.</span>
+        <span>Built for Creators · ZXAION NEWS</span>
       </div>
     </footer>
   </div>
 
-  <script src="/assets/js/links.js?v=20261206-obsidian" defer></script>
-  <script src="/assets/js/app.js?v=20261206-obsidian" defer></script>
-  <script type="module" src="/assets/js/three-scenes.js?v=20261206-obsidian"></script>
+  <script src="/assets/js/links.js?v=20261206-layer2" defer></script>
+  <script src="/assets/js/app.js?v=20261206-layer2" defer></script>
+  <script type="module" src="/assets/js/three-scenes.js?v=20261206-layer2"></script>
 </body>
 </html>

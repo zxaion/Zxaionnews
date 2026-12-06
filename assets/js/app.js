@@ -6,8 +6,6 @@
     document.documentElement.classList.add('has-section-fade');
   }
 
-  // Demo-matched Section Wipe settings:
-  // Shrink: A little ('little'), Shrink speed: Gradual ('gradual')
   window.ZXAION_WIPE_SETTINGS = Object.assign(
     {
       shrink: 'little',       // 'off' | 'little' | 'medium'
@@ -133,14 +131,14 @@
   if (searchTriggers.length && searchModal && searchInput && searchResults) {
     const directoryItems = [
       { title: 'Overview — Build. Create. Connect.', tag: 'Hero', href: '#hero', keywords: 'hero overview beranda' },
-      { title: 'Ecosystem Carousel — Jelajah Kanal', tag: 'Dock', href: '#ecosystem-carousel', keywords: 'carousel vista ecosystem' },
+      { title: 'Ecosystem Carousel — Komunitas & Kanal', tag: 'Layer 2', href: '#ecosystem-carousel', keywords: 'carousel vista ecosystem community' },
       { title: 'ZX Gallery — Explore Our Latest Works', tag: 'Showcase', href: '#zx-gallery', keywords: 'gallery gambar visual tiktok pinterest deviantart pixabay instagram facebook' },
       { title: 'ZAUDIO — Listen to ZXAION Music', tag: 'Audio', href: '#zaudio', keywords: 'audio musik ai soundcloud synth' },
-      { title: 'ZXAION App — Take ZXAION Anywhere', tag: 'Mobile', href: '#zxaion-apps', keywords: 'app aplikasi mobile download' },
-      { title: 'ZStore — Official Store & News', tag: 'Store', href: '#zxstore', keywords: 'store toko produk digital zstore zxstore' },
-      { title: 'ZE-Book — Read. Learn. Grow.', tag: 'Publikasi', href: '#zebooks', keywords: 'ebook buku literasi publikasi' },
+      { title: 'ZXStore — Official Store & News', tag: 'Store', href: '#zxstore', keywords: 'store toko produk digital zstore zxstore' },
+      { title: 'ZE-books — Read. Learn. Grow.', tag: 'Publikasi', href: '#zebooks', keywords: 'ebook buku literasi publikasi' },
       { title: 'ZFootage — Premium Visuals', tag: 'Motion', href: '#zfootage', keywords: 'footage video sinematik motion' },
-      { title: 'Z-AI — Smarter. Together.', tag: 'Neural AI', href: '#zai', keywords: 'ai kecerdasan buatan 3d cube' },
+      { title: 'ZXAION AI — Smarter. Together.', tag: 'Neural AI', href: '#zai', keywords: 'ai kecerdasan buatan 3d cube' },
+      { title: 'ZxaionApplications — Take ZXAION Anywhere', tag: 'Apps', href: '#zxaion-apps', keywords: 'app aplikasi mobile download' },
       { title: 'Community — Join Our Community', tag: 'Discord', href: '#community', keywords: 'community komunitas chat discord' },
       { title: 'Creator Culture — For Creators, By Creators', tag: 'Culture', href: '#creator-culture', keywords: 'creator kreator kolaborasi budaya' },
       { title: 'Manifesto — Build. Create. Connect.', tag: 'Visi', href: '#manifesto', keywords: 'manifesto visi misi' },
@@ -235,7 +233,7 @@
     }
   });
 
-  // 01 / 03 Hero Editorial Slide Switcher (when present)
+  // 01 / 03 Hero Editorial Slide Switcher
   const slideCounter = document.querySelector('#hero-slide-counter');
   const prevSlideBtn = document.querySelector('#hero-prev-slide');
   const nextSlideBtn = document.querySelector('#hero-next-slide');
@@ -309,49 +307,118 @@
   }
 
   // =========================================================================
-  // 3. Sticky Section Wipe, Gradual Content Shrink & Section Fade-In
+  // 2c. Layer 2 Word-by-Word Fade-In Animator (#ecosystem-carousel)
   // =========================================================================
-  const wipeSections = Array.from(document.querySelectorAll('.wipe-section'));
-  const closingSection = document.querySelector('#closing-layer');
   const carouselEl = document.querySelector('#ecosystem-carousel');
+  const wordFadeContainers = carouselEl
+    ? Array.from(carouselEl.querySelectorAll('[data-word-fade]'))
+    : [];
+
+  const wrapWordsForFade = (container, startIndex) => {
+    let idx = startIndex;
+    const textTargets = container.querySelectorAll(
+      '.layer2-community-tag, h2, h3, p, .layer2-card-num, .layer2-card-link'
+    );
+
+    textTargets.forEach((target) => {
+      if (target.dataset.wordsPrepared === 'true') return;
+      target.dataset.wordsPrepared = 'true';
+      const plainLabel = target.textContent.replace(/\s+/g, ' ').trim();
+      if (plainLabel && !target.hasAttribute('aria-label')) {
+        target.setAttribute('aria-label', plainLabel);
+      }
+
+      const walker = document.createTreeWalker(target, NodeFilter.SHOW_TEXT, null);
+      const textNodes = [];
+      let current;
+      while ((current = walker.nextNode())) {
+        if (current.nodeValue && current.nodeValue.trim().length > 0) {
+          textNodes.push(current);
+        }
+      }
+
+      textNodes.forEach((node) => {
+        const parts = node.nodeValue.split(/(\s+)/);
+        const frag = document.createDocumentFragment();
+        parts.forEach((part) => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) {
+            frag.appendChild(document.createTextNode(part));
+          } else {
+            const span = document.createElement('span');
+            span.className = 'word-fade-unit';
+            span.style.setProperty('--word-i', String(idx));
+            span.textContent = part;
+            frag.appendChild(span);
+            idx += 1;
+          }
+        });
+        node.parentNode.replaceChild(frag, node);
+      });
+    });
+
+    return idx;
+  };
+
+  if (carouselEl && wordFadeContainers.length) {
+    let wordCounter = 0;
+    wordFadeContainers.forEach((container) => {
+      wordCounter = wrapWordsForFade(container, wordCounter);
+    });
+
+    if (reducedMotion) {
+      carouselEl.classList.add('is-words-visible');
+    }
+  }
+
+  // =========================================================================
+  // 3. Sticky Section Wipe, Gradual Content Shrink & IntersectionObserver Fade
+  // =========================================================================
+  const wipeSections = Array.from(document.querySelectorAll('#wipe-main > .wipe-section'));
+  const closingSection = document.querySelector('#closing-layer');
   const wipeMain = document.querySelector('#wipe-main');
-  const obsHeroGrid = document.querySelector('.obs-hero-grid');
   const revealTargets = Array.from(document.querySelectorAll('.js-reveal'));
   const fadeSections = Array.from(
     document.querySelectorAll(
-      '.obs-carousel-band, .obs-section, .site-footer--obsidian, .wipe-section:not([data-wipe-index="0"]), #newsletter, #site-footer'
+      '#wipe-main > .wipe-section:not([data-wipe-index="0"]), #newsletter, #site-footer'
     )
   );
+  const supportsIntersectionObserver = !reducedMotion && 'IntersectionObserver' in window;
 
-  const revealSectionInViewport = () => {
+  const revealAboveOrFallback = (checkAboveOnly) => {
     const vh = window.innerHeight || 800;
+    const limitY = checkAboveOnly ? 0 : vh * 0.94;
     fadeSections.forEach((sec) => {
       if (sec.classList.contains('is-section-visible')) return;
       const rect = sec.getBoundingClientRect();
-      if (rect.top < vh * 0.94 && rect.bottom > 0) {
+      if (checkAboveOnly ? rect.bottom < 0 : rect.top < limitY && rect.bottom > 0) {
         sec.classList.add('is-section-visible');
+        if (sec === carouselEl) carouselEl.classList.add('is-words-visible');
       }
     });
     revealTargets.forEach((el) => {
       if (el.classList.contains('is-visible')) return;
       const rect = el.getBoundingClientRect();
-      if (rect.top < vh * 0.96 && rect.bottom > 0) {
+      if (checkAboveOnly ? rect.bottom < 0 : rect.top < vh * 0.96 && rect.bottom > 0) {
         el.classList.add('is-visible');
       }
     });
   };
 
-  if (!reducedMotion && 'IntersectionObserver' in window) {
+  if (supportsIntersectionObserver) {
     const sectionObserver = new IntersectionObserver(
       (entries, observer) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add('is-section-visible');
+            if (entry.target === carouselEl) {
+              carouselEl.classList.add('is-words-visible');
+            }
             observer.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.04, rootMargin: '0px 0px -4% 0px' }
+      { threshold: 0.04, rootMargin: '0px 0px -6% 0px' }
     );
     fadeSections.forEach((sec) => sectionObserver.observe(sec));
 
@@ -364,12 +431,16 @@
           }
         });
       },
-      { threshold: 0.04 }
+      { threshold: 0.06, rootMargin: '0px 0px -4% 0px' }
     );
     revealTargets.forEach((el) => revealObserver.observe(el));
+
+    // Reveal any layers already scrolled past on deep-link or reload
+    revealAboveOrFallback(true);
   } else {
     fadeSections.forEach((sec) => sec.classList.add('is-section-visible'));
     revealTargets.forEach((el) => el.classList.add('is-visible'));
+    if (carouselEl) carouselEl.classList.add('is-words-visible');
   }
 
   const checkSectionOverflow = () => {
@@ -380,9 +451,6 @@
         sec.classList.add('is-tall-fallback');
       }
     });
-    if (heroSection && heroSection.classList.contains('obs-hero')) {
-      heroSection.style.position = heroSection.scrollHeight > vh + 16 ? 'relative' : '';
-    }
   };
 
   const applySectionWipeShrink = () => {
@@ -394,37 +462,19 @@
     const shouldSkipShrink = reducedMotion || shrinkMode === 'off';
     const maxShrink = shrinkMode === 'medium' ? 0.14 : 0.075;
 
-    // Gentle gradual sink on Obsidian sticky hero as the dock/main slides up
-    if (heroSection && obsHeroGrid && heroSection.classList.contains('obs-hero')) {
-      const nextLayer = carouselEl || wipeMain;
-      if (shouldSkipShrink || !nextLayer || heroSection.style.position === 'relative') {
-        obsHeroGrid.style.transform = '';
-        obsHeroGrid.style.opacity = '';
-      } else {
-        const nextTop = nextLayer.getBoundingClientRect().top;
-        const raw = Math.min(1, Math.max(0, (vh - nextTop) / vh));
-        if (raw <= 0.001) {
-          obsHeroGrid.style.transform = '';
-          obsHeroGrid.style.opacity = '';
-        } else {
-          const eased =
-            speedMode === 'snappy'
-              ? 1 - Math.pow(1 - raw, 2.2)
-              : raw * raw * (3 - 2 * raw) * 0.65 + raw * 0.35;
-          const scale = 1 - eased * maxShrink;
-          const sinkY = -eased * 14;
-          const opacity = 1 - eased * 0.38;
-          obsHeroGrid.style.transform = `translate3d(0, ${sinkY.toFixed(2)}px, 0) scale(${scale.toFixed(4)})`;
-          obsHeroGrid.style.opacity = opacity.toFixed(3);
-        }
-      }
-    }
-
     wipeSections.forEach((section, idx) => {
       const content = section.querySelector('.wipe-content');
       if (!content) return;
 
-      if (shouldSkipShrink || section.classList.contains('is-tall-fallback')) {
+      const isVisible =
+        idx === 0 || section.classList.contains('is-section-visible');
+
+      if (
+        shouldSkipShrink ||
+        section.classList.contains('is-tall-fallback') ||
+        !isVisible
+      ) {
+        section.classList.remove('is-wipe-shrinking');
         content.style.transform = '';
         content.style.opacity = '';
         return;
@@ -436,6 +486,7 @@
           : wipeSections[idx + 1] || closingSection;
 
       if (!nextLayer) {
+        section.classList.remove('is-wipe-shrinking');
         content.style.transform = '';
         content.style.opacity = '';
         return;
@@ -445,8 +496,9 @@
       const raw = Math.min(1, Math.max(0, (vh - nextTop) / vh));
 
       if (raw <= 0.001) {
-        content.style.transform = 'translate3d(0, 0, 0) scale(1)';
-        content.style.opacity = '1';
+        section.classList.remove('is-wipe-shrinking');
+        content.style.transform = '';
+        content.style.opacity = '';
         return;
       }
 
@@ -459,6 +511,7 @@
       const sinkY = -eased * 16;
       const opacity = 1 - eased * 0.42;
 
+      section.classList.add('is-wipe-shrinking');
       content.style.transform = `translate3d(0, ${sinkY.toFixed(2)}px, 0) scale(${scale.toFixed(4)})`;
       content.style.opacity = opacity.toFixed(3);
     });
@@ -477,7 +530,9 @@
         : 28;
       header.classList.toggle('is-scrolled', window.scrollY > threshold);
     }
-    revealSectionInViewport();
+    if (!supportsIntersectionObserver && !reducedMotion) {
+      revealAboveOrFallback(false);
+    }
     applySectionWipeShrink();
     scrollTicking = false;
   };
@@ -509,13 +564,14 @@
       if (reducedMotion) {
         fadeSections.forEach((sec) => sec.classList.add('is-section-visible'));
         revealTargets.forEach((el) => el.classList.add('is-visible'));
+        if (carouselEl) carouselEl.classList.add('is-words-visible');
       }
       applySectionWipeShrink();
       syncHeroVideoPlayback();
     });
   }
 
-  // Accurate smooth anchor scrolling across sticky hero & obsidian flow sections
+  // Accurate smooth anchor scrolling across sticky wipe stack & unified showcase hub
   const getNaturalTargetY = (targetEl) => {
     if (!targetEl) return null;
     if (targetEl.id === 'hero') return 0;
@@ -526,9 +582,13 @@
       for (const child of children) {
         if (child === targetEl) return y;
         if (child.contains(targetEl)) {
-          return y + targetEl.offsetTop;
+          const childRect = child.getBoundingClientRect();
+          const targetRect = targetEl.getBoundingClientRect();
+          return y + Math.max(0, targetRect.top - childRect.top - 28);
         }
-        y += child.offsetHeight;
+        if (!child.classList.contains('site-header--glass')) {
+          y += child.offsetHeight;
+        }
       }
       return y;
     }
@@ -549,8 +609,13 @@
     if (targetY !== null) {
       e.preventDefault();
       target.classList.add('is-section-visible', 'is-visible');
-      const parentSection = target.closest('.obs-section, .obs-carousel-band, .site-footer--obsidian');
-      if (parentSection) parentSection.classList.add('is-section-visible');
+      const parentWipe = target.closest('.wipe-section');
+      if (parentWipe) {
+        parentWipe.classList.add('is-section-visible');
+      }
+      if (target === carouselEl) {
+        carouselEl.classList.add('is-words-visible');
+      }
       target.querySelectorAll('.js-reveal').forEach((el) => el.classList.add('is-visible'));
 
       window.scrollTo({
@@ -759,7 +824,7 @@
   }
 
   // =========================================================================
-  // 4b. Band 1: ZX Gallery Interactive Slide Sets (Arrows & Pagination Dots)
+  // 4b. Unified Hub: ZX Gallery Spotlight Carousel (Arrows, Peek Cards & Dots)
   // =========================================================================
   const galleryStage = document.querySelector('#zx-gallery-stage');
   const galleryPrevBtn = document.querySelector('#gallery-slide-prev');
@@ -767,35 +832,74 @@
   const galleryDots = Array.from(document.querySelectorAll('[data-gallery-dot]'));
 
   if (galleryStage && galleryDots.length) {
-    const gallerySets = [
-      ['Crystal Lotus · Vol. 01', 'Obsidian Spire · Vol. 02', 'Ether Ribbon · Vol. 03'],
-      ['Aether Bloom · Vol. 04', 'Prism Citadel · Vol. 05', 'Violet Drift · Vol. 06'],
-      ['Lunar Lattice · Vol. 07', 'Amethyst Gate · Vol. 08', 'Nebula Silk · Vol. 09'],
-      ['Quantum Petal · Vol. 10', 'Shadow Monolith · Vol. 11', 'Pulse Horizon · Vol. 12'],
-      ['Solaris Shard · Vol. 13', 'Verse Sanctuary · Vol. 14', 'Astral Current · Vol. 15'],
+    const gallerySlides = [
+      {
+        title: 'ZXAION Fantasy World',
+        meta: 'Concept Art · 4K',
+        src: '/assets/aistudio/1681d085-2021-49b5-a010-c1ea1178d394_f4a36cab.png',
+      },
+      {
+        title: 'Obsidian Violet Flow',
+        meta: '3D Abstract · 4K',
+        src: '/assets/aistudio/1796557471345_35eef149.jpg',
+      },
+      {
+        title: 'Sakura Sky Sanctuary',
+        meta: 'World Design · 4K',
+        src: '/assets/aistudio/ff7b0a80-f0e9-47ed-a2d4-dcdf55945f42.png_7ef8457e_4b49a61b.jpg',
+      },
+      {
+        title: 'Citadel Above Clouds',
+        meta: 'Environment · 4K',
+        src: '/assets/aistudio/PSX_20261206_182300_b3647476.jpg',
+      },
+      {
+        title: 'ZXAION Sovereign Crest',
+        meta: 'Brand Art · 4K',
+        src: '/assets/aistudio/file_000000002e7c8207b5f0af49cb973535_8d2791af.png',
+      },
+      {
+        title: 'Aether Ring Horizon',
+        meta: 'Key Visual · 4K',
+        src: '/assets/aistudio/file_0000000040848207b2d3e714f9845c24_b745f253.png',
+      },
     ];
-    let activeGallerySet = 0;
 
-    const slots = [0, 1, 2].map((i) => galleryStage.querySelector(`[data-gallery-slot="${i}"]`));
+    let activeSlide = 0;
+    const prevCard = galleryStage.querySelector('[data-gallery-slot="prev"]');
+    const featuredCard = galleryStage.querySelector('[data-gallery-slot="featured"]');
+    const nextCard = galleryStage.querySelector('[data-gallery-slot="next"]');
+    const featuredTitle = document.querySelector('#gallery-featured-title');
+    const featuredMeta = document.querySelector('#gallery-featured-meta');
 
-    const applyGallerySet = (nextIdx) => {
-      activeGallerySet = (nextIdx + gallerySets.length) % gallerySets.length;
-      const labels = gallerySets[activeGallerySet];
+    const syncCardImage = (cardEl, slide) => {
+      if (!cardEl || !slide) return;
+      const imgEl = cardEl.querySelector('img');
+      if (!imgEl) return;
+      cardEl.classList.add('is-swapping');
+      window.setTimeout(() => {
+        imgEl.src = slide.src;
+        imgEl.alt = slide.title;
+        cardEl.classList.remove('is-swapping');
+      }, 110);
+    };
 
-      slots.forEach((slotEl, slotIdx) => {
-        if (!slotEl) return;
-        const labelEl = slotEl.querySelector('.obs-art-label');
-        slotEl.classList.add('is-swapping');
-        window.setTimeout(() => {
-          if (labelEl) labelEl.textContent = labels[slotIdx];
-          const hueShift = activeGallerySet * 18 + slotIdx * 6;
-          slotEl.style.filter = activeGallerySet === 0 ? '' : `hue-rotate(${hueShift}deg) saturate(1.06)`;
-          slotEl.classList.remove('is-swapping');
-        }, 120);
-      });
+    const applyGallerySlide = (nextIdx) => {
+      const total = gallerySlides.length;
+      activeSlide = (nextIdx + total) % total;
+      const prevIdx = (activeSlide - 1 + total) % total;
+      const nextItemIdx = (activeSlide + 1) % total;
+
+      const currentSlide = gallerySlides[activeSlide];
+      syncCardImage(prevCard, gallerySlides[prevIdx]);
+      syncCardImage(featuredCard, currentSlide);
+      syncCardImage(nextCard, gallerySlides[nextItemIdx]);
+
+      if (featuredTitle) featuredTitle.textContent = currentSlide.title;
+      if (featuredMeta) featuredMeta.textContent = currentSlide.meta;
 
       galleryDots.forEach((dot, idx) => {
-        const isMatch = idx === activeGallerySet;
+        const isMatch = idx === activeSlide;
         dot.classList.toggle('is-active', isMatch);
         dot.setAttribute('aria-selected', String(isMatch));
       });
@@ -803,26 +907,46 @@
 
     if (galleryPrevBtn) {
       galleryPrevBtn.addEventListener('click', () => {
-        applyGallerySet(activeGallerySet - 1);
+        applyGallerySlide(activeSlide - 1);
       });
     }
 
     if (galleryNextBtn) {
       galleryNextBtn.addEventListener('click', () => {
-        applyGallerySet(activeGallerySet + 1);
+        applyGallerySlide(activeSlide + 1);
+      });
+    }
+
+    if (prevCard) {
+      prevCard.addEventListener('click', () => applyGallerySlide(activeSlide - 1));
+      prevCard.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          applyGallerySlide(activeSlide - 1);
+        }
+      });
+    }
+
+    if (nextCard) {
+      nextCard.addEventListener('click', () => applyGallerySlide(activeSlide + 1));
+      nextCard.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          applyGallerySlide(activeSlide + 1);
+        }
       });
     }
 
     galleryDots.forEach((dot) => {
       dot.addEventListener('click', () => {
         const idx = Number(dot.getAttribute('data-gallery-dot') || 0);
-        applyGallerySet(idx);
+        applyGallerySlide(idx);
       });
     });
   }
 
   // =========================================================================
-  // 5. Band 2: ZAUDIO Lightweight Web Audio Synth Preview
+  // 5. ZAUDIO Lightweight Web Audio Synth Preview
   // =========================================================================
   const audioDeck = document.querySelector('#zaudio-deck');
   const audioToggle = document.querySelector('#zaudio-toggle');
@@ -933,7 +1057,7 @@
   }
 
   // =========================================================================
-  // 6. Band 6: Newsletter Form Validation
+  // 6. Layer 15: Newsletter Form Validation
   // =========================================================================
   const newsletterForm = document.querySelector('#newsletter-form');
   const newsletterEmail = document.querySelector('#newsletter-email');
